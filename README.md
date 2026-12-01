@@ -10,7 +10,6 @@ Once the paper is accepted, this repository will be updated and the final citati
 - Data partition indices
 - Data integrity files
 
-*(Adjust to the final folder layout.)*
 
 ## Data
 
@@ -21,9 +20,6 @@ https://doi.org/10.17632/9rw3vkcfy4.6
 
 Rostam, Z. R. K., & Kertész, G. (2026). Beyond hard routing: Fusing flat and hierarchical heads for scientific abstract classification. Manuscript under review.
 
-## License
-
-*(Add a license.)*
 
 ## Contact
 
