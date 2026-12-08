@@ -1,6 +1,6 @@
-# Beyond Hard Routing: Fusing Flat and Hierarchical Heads for Scientific Abstract Classification
+# Beyond Hard Routing
 
-Code, data partitions and saved outputs for a manuscript currently **under review**.
+Code, data partitions and saved outputs for hierarchical and flat scientific abstract classification (manuscript under review).
 
 Once the paper is accepted, this repository will be updated and the final citation and DOI will be shared here.
 
@@ -44,11 +44,7 @@ The evaluation was run with torch 2.14.1+cu130, transformers 5.24.1, scikit-lear
 
 ## Citation
 
-Rostam, Z. R. K., & Kertész, G. (2026). Beyond hard routing: Fusing flat and hierarchical heads for scientific abstract classification. Manuscript under review.
-
-## License
-
-*(Add a license.)*
+The manuscript is under review. The citation and DOI will be added after acceptance.
 
 ## Contact
 
