@@ -1,0 +1,12 @@
+
+=================== WoS-11967 ===================
+documents 11967 | domains 7 | leaf classes (YL1,YL2) 34 | HiAGM leaf names 34
+[PASS] every document found in WoS-46985 (exact text, else cosine >= 0.95)  exact 11268, near 699, unmatched 0
+[PASS] no two documents map to the same WoS-46985 document  0 repeated sources
+[PASS] subset leaves map to a single WoS-46985 leaf  34 of 34 subset leaves map uniquely
+[PASS] train / val / test are disjoint and cover the dataset  {'train': 7684, 'test': 2406, 'val': 1877}
+[PASS] no exact-duplicate abstract appears in two splits  0 shared texts
+[PASS] every leaf class has training documents  missing in train 0
+[PASS] every leaf class occurs in validation and test  missing in val 0, in test 0
+[INFO] smallest leaf class (train / val / test)  31 / 13 / 9
+[INFO] documents with a near-duplicate (cosine >= 0.9) in a different split  20 documents; test documents affected: 6 of 2406 -> clean_test has 2400

@@ -1,0 +1,12 @@
+{
+  "labels_sha256": "8232ed25e88a993a8da557f26b04c5966d6c2c43588346daba708318deba7f31",
+  "encoders": {
+    "sci": "allenai/scibert_scivocab_uncased",
+    "bio": "dmis-lab/biobert-base-cased-v1.2"
+  },
+  "variants": {
+    "A1_no_mutual": "71cfdb46f76a93cc",
+    "A8_kl": "9095022fc9a1bb54",
+    "A9_sci_sci_indep": "7ea927aafa051c9c"
+  }
+}

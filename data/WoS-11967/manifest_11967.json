@@ -1,0 +1,19 @@
+{
+  "dataset": "11967",
+  "sizes": {
+    "train": 7684,
+    "test": 2406,
+    "val": 1877
+  },
+  "n_failed": 0,
+  "extra": {
+    "near_match_cos_min": 0.9856903553009033
+  },
+  "labels_sha256": "8232ed25e88a993a8da557f26b04c5966d6c2c43588346daba708318deba7f31",
+  "versions": {
+    "python": "3.13.16",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1"
+  }
+}

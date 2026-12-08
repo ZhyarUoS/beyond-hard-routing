@@ -1,0 +1,5 @@
+comparison,family,A,B,n_seeds,diff_pp,ci95_lo_pp,ci95_hi_pp,mcnemar_only_A,mcnemar_only_B,mcnemar_p_median_over_seeds,p_holm_within_family
+SciBERT+BioBERT vs SciBERT+SciBERT (both independent),ablation,A1_no_mutual__beam1,A9_sci_sci_indep__beam1,3,0.75,0.24,1.27,185,131,0.17156469715424197,0.3431
+soft mutual (KL) vs independent pair,ablation,A8_kl__beam1,A1_no_mutual__beam1,3,0.01,-0.39,0.4,96,95,0.2528697301676033,0.3431
+soft mutual vs independent (CE),loss,A8_kl__beam1,A1_no_mutual__beam1,3,0.01,-0.39,0.4,96,95,0.2528697301676033,0.5057
+"soft mutual vs independent (CE, selected decoder)",loss,A8_kl__all_sel,A1_no_mutual__all_sel,3,0.17,-0.19,0.54,96,84,0.765991824244793,0.766

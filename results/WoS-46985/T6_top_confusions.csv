@@ -1,0 +1,901 @@
+true,predicted,docs,system
+Medical | Anxiety,Psychology | Depression,17,A1_no_mutual__beam1
+Medical | Migraine,Medical | Headache,14,A1_no_mutual__beam1
+CS | Distributed computing,CS | Parallel computing,12,A1_no_mutual__beam1
+Medical | Autism,Psychology | Social cognition,10,A1_no_mutual__beam1
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A1_no_mutual__beam1
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A1_no_mutual__beam1
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A1_no_mutual__beam1
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A1_no_mutual__beam1
+Medical | Bipolar Disorder,Psychology | Depression,7,A1_no_mutual__beam1
+biochemistry | Genetics,biochemistry | Immunology,7,A1_no_mutual__beam1
+Medical | Anxiety,Psychology | Depression,16,A1_no_mutual__beam2
+Medical | Migraine,Medical | Headache,14,A1_no_mutual__beam2
+CS | Distributed computing,CS | Parallel computing,12,A1_no_mutual__beam2
+Medical | Autism,Psychology | Social cognition,10,A1_no_mutual__beam2
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A1_no_mutual__beam2
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A1_no_mutual__beam2
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A1_no_mutual__beam2
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A1_no_mutual__beam2
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__beam2
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__beam2
+Medical | Anxiety,Psychology | Depression,16,A1_no_mutual__beam3
+Medical | Migraine,Medical | Headache,14,A1_no_mutual__beam3
+CS | Distributed computing,CS | Parallel computing,12,A1_no_mutual__beam3
+Medical | Autism,Psychology | Social cognition,10,A1_no_mutual__beam3
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A1_no_mutual__beam3
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A1_no_mutual__beam3
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A1_no_mutual__beam3
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A1_no_mutual__beam3
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__beam3
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__beam3
+Medical | Anxiety,Psychology | Depression,16,A1_no_mutual__full
+Medical | Migraine,Medical | Headache,14,A1_no_mutual__full
+CS | Distributed computing,CS | Parallel computing,12,A1_no_mutual__full
+Medical | Autism,Psychology | Social cognition,10,A1_no_mutual__full
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A1_no_mutual__full
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A1_no_mutual__full
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A1_no_mutual__full
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A1_no_mutual__full
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__full
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__full
+Medical | Migraine,Medical | Headache,15,A1_no_mutual__flat
+Medical | Anxiety,Psychology | Depression,11,A1_no_mutual__flat
+CS | Distributed computing,CS | Parallel computing,9,A1_no_mutual__flat
+Medical | Atrial Fibrillation,Psychology | Depression,8,A1_no_mutual__flat
+Medical | Mental Health,Psychology | Depression,8,A1_no_mutual__flat
+biochemistry | Enzymology,biochemistry | Molecular biology,8,A1_no_mutual__flat
+biochemistry | Immunology,Medical | Asthma,8,A1_no_mutual__flat
+Medical | Birth Control,Medical | Emergency Contraception,8,A1_no_mutual__flat
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A1_no_mutual__flat
+biochemistry | Genetics,biochemistry | Molecular biology,7,A1_no_mutual__flat
+Medical | Migraine,Medical | Headache,16,A1_no_mutual__fusion25
+Medical | Anxiety,Psychology | Depression,16,A1_no_mutual__fusion25
+CS | Distributed computing,CS | Parallel computing,10,A1_no_mutual__fusion25
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A1_no_mutual__fusion25
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__fusion25
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__fusion25
+Medical | Autism,Psychology | Social cognition,7,A1_no_mutual__fusion25
+biochemistry | Immunology,Medical | Asthma,7,A1_no_mutual__fusion25
+Medical | Birth Control,Medical | Emergency Contraception,7,A1_no_mutual__fusion25
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,7,A1_no_mutual__fusion25
+Medical | Migraine,Medical | Headache,15,A1_no_mutual__fusion50
+Medical | Anxiety,Psychology | Depression,15,A1_no_mutual__fusion50
+CS | Distributed computing,CS | Parallel computing,9,A1_no_mutual__fusion50
+Medical | Autism,Psychology | Social cognition,8,A1_no_mutual__fusion50
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__fusion50
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A1_no_mutual__fusion50
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,A1_no_mutual__fusion50
+ECE | Analog signal processing,ECE | Operational amplifier,7,A1_no_mutual__fusion50
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__fusion50
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,7,A1_no_mutual__fusion50
+Medical | Migraine,Medical | Headache,15,A1_no_mutual__fusion75
+Medical | Anxiety,Psychology | Depression,10,A1_no_mutual__fusion75
+CS | Distributed computing,CS | Parallel computing,9,A1_no_mutual__fusion75
+Medical | Birth Control,Medical | Emergency Contraception,8,A1_no_mutual__fusion75
+Medical | Dementia,Medical | Alzheimer's Disease,7,A1_no_mutual__fusion75
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__fusion75
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__fusion75
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,7,A1_no_mutual__fusion75
+Medical | Autism,Psychology | Social cognition,7,A1_no_mutual__fusion75
+biochemistry | Genetics,biochemistry | Molecular biology,7,A1_no_mutual__fusion75
+Medical | Migraine,Medical | Headache,15,A1_no_mutual__fusion_sel
+Medical | Anxiety,Psychology | Depression,10,A1_no_mutual__fusion_sel
+CS | Distributed computing,CS | Parallel computing,9,A1_no_mutual__fusion_sel
+Medical | Birth Control,Medical | Emergency Contraception,8,A1_no_mutual__fusion_sel
+Medical | Dementia,Medical | Alzheimer's Disease,7,A1_no_mutual__fusion_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__fusion_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__fusion_sel
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,7,A1_no_mutual__fusion_sel
+Medical | Autism,Psychology | Social cognition,7,A1_no_mutual__fusion_sel
+biochemistry | Genetics,biochemistry | Molecular biology,7,A1_no_mutual__fusion_sel
+Medical | Migraine,Medical | Headache,15,A1_no_mutual__all_sel
+Medical | Anxiety,Psychology | Depression,10,A1_no_mutual__all_sel
+CS | Distributed computing,CS | Parallel computing,9,A1_no_mutual__all_sel
+Medical | Birth Control,Medical | Emergency Contraception,8,A1_no_mutual__all_sel
+Medical | Dementia,Medical | Alzheimer's Disease,7,A1_no_mutual__all_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__all_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__all_sel
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,7,A1_no_mutual__all_sel
+Medical | Autism,Psychology | Social cognition,7,A1_no_mutual__all_sel
+biochemistry | Genetics,biochemistry | Molecular biology,7,A1_no_mutual__all_sel
+Medical | Anxiety,Psychology | Depression,16,A1_no_mutual__ts_sel
+Medical | Migraine,Medical | Headache,14,A1_no_mutual__ts_sel
+CS | Distributed computing,CS | Parallel computing,12,A1_no_mutual__ts_sel
+Medical | Autism,Psychology | Social cognition,10,A1_no_mutual__ts_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A1_no_mutual__ts_sel
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A1_no_mutual__ts_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A1_no_mutual__ts_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A1_no_mutual__ts_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A1_no_mutual__ts_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,A1_no_mutual__ts_sel
+Medical | Migraine,Medical | Headache,11,A2_sci_only__beam2
+CS | Distributed computing,CS | Parallel computing,10,A2_sci_only__beam2
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__beam2
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A2_sci_only__beam2
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A2_sci_only__beam2
+Medical | Emergency Contraception,Medical | Birth Control,8,A2_sci_only__beam2
+ECE | Electricity,Civil | Solar Energy,8,A2_sci_only__beam2
+Medical | Dementia,Medical | Alzheimer's Disease,8,A2_sci_only__beam2
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__beam2
+Medical | Skin Care,Medical | Atopic Dermatitis,8,A2_sci_only__beam2
+Medical | Migraine,Medical | Headache,11,A2_sci_only__beam3
+CS | Distributed computing,CS | Parallel computing,10,A2_sci_only__beam3
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__beam3
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A2_sci_only__beam3
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A2_sci_only__beam3
+Medical | Emergency Contraception,Medical | Birth Control,8,A2_sci_only__beam3
+ECE | Electricity,Civil | Solar Energy,8,A2_sci_only__beam3
+Medical | Dementia,Medical | Alzheimer's Disease,8,A2_sci_only__beam3
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__beam3
+Medical | Skin Care,Medical | Atopic Dermatitis,8,A2_sci_only__beam3
+Medical | Myelofibrosis,Medical | Polycythemia Vera,13,A2_sci_only__flat
+CS | Distributed computing,CS | Parallel computing,11,A2_sci_only__flat
+Medical | Migraine,Medical | Headache,11,A2_sci_only__flat
+Psychology | Depression,Medical | Bipolar Disorder,10,A2_sci_only__flat
+biochemistry | Immunology,Medical | Asthma,9,A2_sci_only__flat
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A2_sci_only__flat
+ECE | Analog signal processing,ECE | Operational amplifier,8,A2_sci_only__flat
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A2_sci_only__flat
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__flat
+Medical | Birth Control,Medical | Emergency Contraception,8,A2_sci_only__flat
+Medical | Migraine,Medical | Headache,11,A2_sci_only__fusion25
+Psychology | Depression,Medical | Bipolar Disorder,10,A2_sci_only__fusion25
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__fusion25
+CS | Distributed computing,CS | Parallel computing,9,A2_sci_only__fusion25
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A2_sci_only__fusion25
+Medical | Mental Health,Psychology | Depression,8,A2_sci_only__fusion25
+Medical | Dementia,Medical | Alzheimer's Disease,8,A2_sci_only__fusion25
+biochemistry | Genetics,biochemistry | Immunology,7,A2_sci_only__fusion25
+Medical | Emergency Contraception,Medical | Birth Control,7,A2_sci_only__fusion25
+Medical | Atopic Dermatitis,Medical | Asthma,7,A2_sci_only__fusion25
+Medical | Migraine,Medical | Headache,11,A2_sci_only__fusion50
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__fusion50
+Psychology | Depression,Medical | Bipolar Disorder,10,A2_sci_only__fusion50
+biochemistry | Immunology,biochemistry | Cell biology,8,A2_sci_only__fusion50
+biochemistry | Immunology,Medical | Asthma,8,A2_sci_only__fusion50
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A2_sci_only__fusion50
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A2_sci_only__fusion50
+Medical | Mental Health,Psychology | Depression,8,A2_sci_only__fusion50
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__fusion50
+CS | Distributed computing,CS | Parallel computing,8,A2_sci_only__fusion50
+Medical | Myelofibrosis,Medical | Polycythemia Vera,13,A2_sci_only__fusion75
+Psychology | Depression,Medical | Bipolar Disorder,11,A2_sci_only__fusion75
+CS | Distributed computing,CS | Parallel computing,11,A2_sci_only__fusion75
+Medical | Migraine,Medical | Headache,11,A2_sci_only__fusion75
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A2_sci_only__fusion75
+biochemistry | Immunology,Medical | Asthma,8,A2_sci_only__fusion75
+Medical | Birth Control,Medical | Emergency Contraception,8,A2_sci_only__fusion75
+biochemistry | Genetics,biochemistry | Immunology,8,A2_sci_only__fusion75
+ECE | Analog signal processing,ECE | Operational amplifier,8,A2_sci_only__fusion75
+MAE | Fluid mechanics,MAE | Hydraulics,8,A2_sci_only__fusion75
+Medical | Migraine,Medical | Headache,11,A2_sci_only__fusion_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__fusion_sel
+Psychology | Depression,Medical | Bipolar Disorder,10,A2_sci_only__fusion_sel
+biochemistry | Immunology,biochemistry | Cell biology,8,A2_sci_only__fusion_sel
+biochemistry | Immunology,Medical | Asthma,8,A2_sci_only__fusion_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A2_sci_only__fusion_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A2_sci_only__fusion_sel
+Medical | Mental Health,Psychology | Depression,8,A2_sci_only__fusion_sel
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__fusion_sel
+CS | Distributed computing,CS | Parallel computing,8,A2_sci_only__fusion_sel
+Medical | Migraine,Medical | Headache,11,A2_sci_only__all_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__all_sel
+Psychology | Depression,Medical | Bipolar Disorder,10,A2_sci_only__all_sel
+biochemistry | Immunology,biochemistry | Cell biology,8,A2_sci_only__all_sel
+biochemistry | Immunology,Medical | Asthma,8,A2_sci_only__all_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A2_sci_only__all_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A2_sci_only__all_sel
+Medical | Mental Health,Psychology | Depression,8,A2_sci_only__all_sel
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__all_sel
+CS | Distributed computing,CS | Parallel computing,8,A2_sci_only__all_sel
+Medical | Migraine,Medical | Headache,11,A2_sci_only__beam1
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__beam1
+CS | Distributed computing,CS | Parallel computing,10,A2_sci_only__beam1
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A2_sci_only__beam1
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A2_sci_only__beam1
+Medical | Dementia,Medical | Alzheimer's Disease,8,A2_sci_only__beam1
+Psychology | Depression,Medical | Bipolar Disorder,8,A2_sci_only__beam1
+ECE | Electricity,Civil | Solar Energy,8,A2_sci_only__beam1
+Medical | Emergency Contraception,Medical | Birth Control,8,A2_sci_only__beam1
+Medical | Skin Care,Medical | Atopic Dermatitis,8,A2_sci_only__beam1
+Medical | Migraine,Medical | Headache,11,A2_sci_only__full
+CS | Distributed computing,CS | Parallel computing,10,A2_sci_only__full
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__full
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A2_sci_only__full
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A2_sci_only__full
+Medical | Emergency Contraception,Medical | Birth Control,8,A2_sci_only__full
+ECE | Electricity,Civil | Solar Energy,8,A2_sci_only__full
+Medical | Dementia,Medical | Alzheimer's Disease,8,A2_sci_only__full
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__full
+Medical | Skin Care,Medical | Atopic Dermatitis,8,A2_sci_only__full
+Medical | Migraine,Medical | Headache,11,A2_sci_only__ts_sel
+CS | Distributed computing,CS | Parallel computing,10,A2_sci_only__ts_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,10,A2_sci_only__ts_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A2_sci_only__ts_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A2_sci_only__ts_sel
+Medical | Emergency Contraception,Medical | Birth Control,8,A2_sci_only__ts_sel
+ECE | Electricity,Civil | Solar Energy,8,A2_sci_only__ts_sel
+Medical | Dementia,Medical | Alzheimer's Disease,8,A2_sci_only__ts_sel
+Medical | Anxiety,Psychology | Depression,8,A2_sci_only__ts_sel
+Medical | Skin Care,Medical | Atopic Dermatitis,8,A2_sci_only__ts_sel
+Medical | Migraine,Medical | Headache,14,A8_kl__beam1
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A8_kl__beam1
+Medical | Myelofibrosis,Medical | Polycythemia Vera,9,A8_kl__beam1
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A8_kl__beam1
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A8_kl__beam1
+ECE | Analog signal processing,ECE | Operational amplifier,8,A8_kl__beam1
+CS | Distributed computing,CS | Parallel computing,7,A8_kl__beam1
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A8_kl__beam1
+Medical | Birth Control,Medical | Emergency Contraception,7,A8_kl__beam1
+Medical | Asthma,biochemistry | Immunology,7,A8_kl__beam1
+Medical | Migraine,Medical | Headache,14,A8_kl__beam2
+Medical | Myelofibrosis,Medical | Polycythemia Vera,9,A8_kl__beam2
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A8_kl__beam2
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A8_kl__beam2
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A8_kl__beam2
+ECE | Analog signal processing,ECE | Operational amplifier,8,A8_kl__beam2
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A8_kl__beam2
+CS | Distributed computing,CS | Parallel computing,7,A8_kl__beam2
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__beam2
+Medical | Sprains and Strains,Medical | Sports Injuries,7,A8_kl__beam2
+Medical | Migraine,Medical | Headache,14,A8_kl__beam3
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A8_kl__beam3
+Medical | Myelofibrosis,Medical | Polycythemia Vera,9,A8_kl__beam3
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A8_kl__beam3
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A8_kl__beam3
+ECE | Analog signal processing,ECE | Operational amplifier,8,A8_kl__beam3
+biochemistry | Genetics,biochemistry | Immunology,7,A8_kl__beam3
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A8_kl__beam3
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__beam3
+Medical | Asthma,biochemistry | Immunology,7,A8_kl__beam3
+Medical | Migraine,Medical | Headache,14,A8_kl__full
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A8_kl__full
+Medical | Myelofibrosis,Medical | Polycythemia Vera,9,A8_kl__full
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A8_kl__full
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A8_kl__full
+ECE | Analog signal processing,ECE | Operational amplifier,8,A8_kl__full
+biochemistry | Genetics,biochemistry | Immunology,7,A8_kl__full
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A8_kl__full
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__full
+Medical | Asthma,biochemistry | Immunology,7,A8_kl__full
+Medical | Migraine,Medical | Headache,14,A8_kl__flat
+Medical | Anxiety,Psychology | Depression,10,A8_kl__flat
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A8_kl__flat
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A8_kl__flat
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__flat
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A8_kl__flat
+biochemistry | Genetics,biochemistry | Molecular biology,7,A8_kl__flat
+CS | Distributed computing,CS | Parallel computing,7,A8_kl__flat
+Medical | Bipolar Disorder,Psychology | Schizophrenia,7,A8_kl__flat
+biochemistry | Immunology,Medical | Asthma,7,A8_kl__flat
+Medical | Migraine,Medical | Headache,14,A8_kl__fusion25
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A8_kl__fusion25
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A8_kl__fusion25
+Medical | Anxiety,Psychology | Depression,8,A8_kl__fusion25
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A8_kl__fusion25
+CS | Distributed computing,CS | Parallel computing,8,A8_kl__fusion25
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A8_kl__fusion25
+Medical | Birth Control,Medical | Emergency Contraception,8,A8_kl__fusion25
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,A8_kl__fusion25
+ECE | Analog signal processing,ECE | Operational amplifier,7,A8_kl__fusion25
+Medical | Migraine,Medical | Headache,14,A8_kl__fusion50
+Medical | Anxiety,Psychology | Depression,10,A8_kl__fusion50
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A8_kl__fusion50
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A8_kl__fusion50
+CS | Distributed computing,CS | Parallel computing,8,A8_kl__fusion50
+Medical | Birth Control,Medical | Emergency Contraception,8,A8_kl__fusion50
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__fusion50
+Medical | Bipolar Disorder,Psychology | Schizophrenia,7,A8_kl__fusion50
+Medical | Alzheimer's Disease,Medical | Dementia,7,A8_kl__fusion50
+biochemistry | Immunology,Medical | Asthma,7,A8_kl__fusion50
+Medical | Migraine,Medical | Headache,14,A8_kl__fusion75
+Medical | Anxiety,Psychology | Depression,10,A8_kl__fusion75
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A8_kl__fusion75
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A8_kl__fusion75
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A8_kl__fusion75
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__fusion75
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,7,A8_kl__fusion75
+biochemistry | Immunology,Medical | Asthma,7,A8_kl__fusion75
+Medical | Atopic Dermatitis,Medical | Asthma,7,A8_kl__fusion75
+Medical | Birth Control,Medical | Emergency Contraception,7,A8_kl__fusion75
+Medical | Migraine,Medical | Headache,14,A8_kl__ts_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,9,A8_kl__ts_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A8_kl__ts_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A8_kl__ts_sel
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A8_kl__ts_sel
+ECE | Analog signal processing,ECE | Operational amplifier,8,A8_kl__ts_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A8_kl__ts_sel
+CS | Distributed computing,CS | Parallel computing,7,A8_kl__ts_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__ts_sel
+Medical | Sprains and Strains,Medical | Sports Injuries,7,A8_kl__ts_sel
+Medical | Migraine,Medical | Headache,14,A8_kl__fusion_sel
+Medical | Anxiety,Psychology | Depression,10,A8_kl__fusion_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A8_kl__fusion_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A8_kl__fusion_sel
+CS | Distributed computing,CS | Parallel computing,8,A8_kl__fusion_sel
+Medical | Birth Control,Medical | Emergency Contraception,8,A8_kl__fusion_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__fusion_sel
+Medical | Bipolar Disorder,Psychology | Schizophrenia,7,A8_kl__fusion_sel
+Medical | Alzheimer's Disease,Medical | Dementia,7,A8_kl__fusion_sel
+biochemistry | Immunology,Medical | Asthma,7,A8_kl__fusion_sel
+Medical | Migraine,Medical | Headache,14,A8_kl__all_sel
+Medical | Anxiety,Psychology | Depression,10,A8_kl__all_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,A8_kl__all_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A8_kl__all_sel
+CS | Distributed computing,CS | Parallel computing,8,A8_kl__all_sel
+Medical | Birth Control,Medical | Emergency Contraception,8,A8_kl__all_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__all_sel
+Medical | Bipolar Disorder,Psychology | Schizophrenia,7,A8_kl__all_sel
+Medical | Alzheimer's Disease,Medical | Dementia,7,A8_kl__all_sel
+biochemistry | Immunology,Medical | Asthma,7,A8_kl__all_sel
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__beam1
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A10_focal_indep__beam1
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A10_focal_indep__beam1
+Medical | Bipolar Disorder,Psychology | Schizophrenia,9,A10_focal_indep__beam1
+Psychology | Depression,Medical | Bipolar Disorder,9,A10_focal_indep__beam1
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A10_focal_indep__beam1
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__beam1
+biochemistry | Immunology,biochemistry | Cell biology,8,A10_focal_indep__beam1
+Psychology | Schizophrenia,Medical | Bipolar Disorder,7,A10_focal_indep__beam1
+Medical | Dementia,Medical | Alzheimer's Disease,7,A10_focal_indep__beam1
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__beam2
+Psychology | Depression,Medical | Bipolar Disorder,10,A10_focal_indep__beam2
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A10_focal_indep__beam2
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A10_focal_indep__beam2
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__beam2
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A10_focal_indep__beam2
+biochemistry | Immunology,biochemistry | Cell biology,8,A10_focal_indep__beam2
+Medical | Atopic Dermatitis,Medical | Asthma,7,A10_focal_indep__beam2
+ECE | Analog signal processing,ECE | Operational amplifier,7,A10_focal_indep__beam2
+biochemistry | Molecular biology,biochemistry | Enzymology,7,A10_focal_indep__beam2
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__beam3
+Psychology | Depression,Medical | Bipolar Disorder,10,A10_focal_indep__beam3
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A10_focal_indep__beam3
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A10_focal_indep__beam3
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__beam3
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A10_focal_indep__beam3
+biochemistry | Immunology,biochemistry | Cell biology,8,A10_focal_indep__beam3
+Medical | Atopic Dermatitis,Medical | Asthma,7,A10_focal_indep__beam3
+ECE | Analog signal processing,ECE | Operational amplifier,7,A10_focal_indep__beam3
+biochemistry | Molecular biology,biochemistry | Enzymology,7,A10_focal_indep__beam3
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__full
+Psychology | Depression,Medical | Bipolar Disorder,10,A10_focal_indep__full
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A10_focal_indep__full
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A10_focal_indep__full
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__full
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A10_focal_indep__full
+biochemistry | Immunology,biochemistry | Cell biology,8,A10_focal_indep__full
+Medical | Atopic Dermatitis,Medical | Asthma,7,A10_focal_indep__full
+ECE | Analog signal processing,ECE | Operational amplifier,7,A10_focal_indep__full
+biochemistry | Molecular biology,biochemistry | Enzymology,7,A10_focal_indep__full
+Medical | Migraine,Medical | Headache,13,A10_focal_indep__flat
+CS | Distributed computing,CS | Parallel computing,12,A10_focal_indep__flat
+Medical | Anxiety,Psychology | Depression,11,A10_focal_indep__flat
+Medical | Headache,Medical | Migraine,11,A10_focal_indep__flat
+biochemistry | Genetics,biochemistry | Molecular biology,9,A10_focal_indep__flat
+biochemistry | Immunology,Medical | Asthma,9,A10_focal_indep__flat
+Medical | Autism,Psychology | Social cognition,8,A10_focal_indep__flat
+Medical | Skin Care,Medical | Atopic Dermatitis,8,A10_focal_indep__flat
+Medical | Birth Control,Medical | Emergency Contraception,8,A10_focal_indep__flat
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A10_focal_indep__flat
+Medical | Migraine,Medical | Headache,15,A10_focal_indep__fusion25
+Medical | Anxiety,Psychology | Depression,11,A10_focal_indep__fusion25
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A10_focal_indep__fusion25
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A10_focal_indep__fusion25
+Psychology | Depression,Medical | Bipolar Disorder,8,A10_focal_indep__fusion25
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A10_focal_indep__fusion25
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A10_focal_indep__fusion25
+Medical | Dementia,Medical | Alzheimer's Disease,7,A10_focal_indep__fusion25
+CS | Distributed computing,CS | Parallel computing,7,A10_focal_indep__fusion25
+Psychology | Prejudice,Medical | HIV/AIDS,7,A10_focal_indep__fusion25
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__fusion50
+Medical | Anxiety,Psychology | Depression,9,A10_focal_indep__fusion50
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__fusion50
+CS | Distributed computing,CS | Parallel computing,8,A10_focal_indep__fusion50
+Medical | Birth Control,Medical | Emergency Contraception,8,A10_focal_indep__fusion50
+Medical | Atrial Fibrillation,Psychology | Depression,7,A10_focal_indep__fusion50
+biochemistry | Genetics,biochemistry | Molecular biology,7,A10_focal_indep__fusion50
+Medical | Autism,Psychology | Social cognition,7,A10_focal_indep__fusion50
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A10_focal_indep__fusion50
+ECE | Analog signal processing,ECE | Operational amplifier,7,A10_focal_indep__fusion50
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__fusion75
+Medical | Anxiety,Psychology | Depression,11,A10_focal_indep__fusion75
+CS | Distributed computing,CS | Parallel computing,11,A10_focal_indep__fusion75
+biochemistry | Immunology,Medical | Asthma,9,A10_focal_indep__fusion75
+Medical | Birth Control,Medical | Emergency Contraception,8,A10_focal_indep__fusion75
+Medical | Alzheimer's Disease,Medical | Dementia,8,A10_focal_indep__fusion75
+biochemistry | Genetics,biochemistry | Immunology,7,A10_focal_indep__fusion75
+Medical | Atopic Dermatitis,Medical | Asthma,7,A10_focal_indep__fusion75
+biochemistry | Genetics,biochemistry | Molecular biology,7,A10_focal_indep__fusion75
+biochemistry | Molecular biology,biochemistry | Enzymology,7,A10_focal_indep__fusion75
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__ts_sel
+Psychology | Depression,Medical | Bipolar Disorder,10,A10_focal_indep__ts_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A10_focal_indep__ts_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A10_focal_indep__ts_sel
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__ts_sel
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A10_focal_indep__ts_sel
+biochemistry | Immunology,biochemistry | Cell biology,8,A10_focal_indep__ts_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,A10_focal_indep__ts_sel
+ECE | Analog signal processing,ECE | Operational amplifier,7,A10_focal_indep__ts_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,7,A10_focal_indep__ts_sel
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__fusion_sel
+Medical | Anxiety,Psychology | Depression,9,A10_focal_indep__fusion_sel
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__fusion_sel
+CS | Distributed computing,CS | Parallel computing,8,A10_focal_indep__fusion_sel
+Medical | Birth Control,Medical | Emergency Contraception,8,A10_focal_indep__fusion_sel
+Medical | Atrial Fibrillation,Psychology | Depression,7,A10_focal_indep__fusion_sel
+biochemistry | Genetics,biochemistry | Molecular biology,7,A10_focal_indep__fusion_sel
+Medical | Autism,Psychology | Social cognition,7,A10_focal_indep__fusion_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A10_focal_indep__fusion_sel
+ECE | Analog signal processing,ECE | Operational amplifier,7,A10_focal_indep__fusion_sel
+Medical | Migraine,Medical | Headache,14,A10_focal_indep__all_sel
+Medical | Anxiety,Psychology | Depression,9,A10_focal_indep__all_sel
+biochemistry | Immunology,Medical | Asthma,8,A10_focal_indep__all_sel
+CS | Distributed computing,CS | Parallel computing,8,A10_focal_indep__all_sel
+Medical | Birth Control,Medical | Emergency Contraception,8,A10_focal_indep__all_sel
+Medical | Atrial Fibrillation,Psychology | Depression,7,A10_focal_indep__all_sel
+biochemistry | Genetics,biochemistry | Molecular biology,7,A10_focal_indep__all_sel
+Medical | Autism,Psychology | Social cognition,7,A10_focal_indep__all_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A10_focal_indep__all_sel
+ECE | Analog signal processing,ECE | Operational amplifier,7,A10_focal_indep__all_sel
+CS | Distributed computing,CS | Parallel computing,13,A7_focal__beam1
+Medical | Migraine,Medical | Headache,12,A7_focal__beam1
+Psychology | Schizophrenia,Medical | Bipolar Disorder,12,A7_focal__beam1
+Medical | Polycythemia Vera,Medical | Myelofibrosis,10,A7_focal__beam1
+Psychology | Depression,Medical | Atrial Fibrillation,10,A7_focal__beam1
+Psychology | Depression,Medical | Bipolar Disorder,9,A7_focal__beam1
+ECE | Analog signal processing,ECE | Operational amplifier,9,A7_focal__beam1
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A7_focal__beam1
+Psychology | Person perception,Psychology | Nonverbal communication,8,A7_focal__beam1
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__beam1
+CS | Distributed computing,CS | Parallel computing,13,A7_focal__beam2
+Psychology | Schizophrenia,Medical | Bipolar Disorder,12,A7_focal__beam2
+Medical | Migraine,Medical | Headache,12,A7_focal__beam2
+Medical | Polycythemia Vera,Medical | Myelofibrosis,10,A7_focal__beam2
+ECE | Analog signal processing,ECE | Operational amplifier,9,A7_focal__beam2
+Psychology | Depression,Medical | Bipolar Disorder,9,A7_focal__beam2
+Psychology | Depression,Medical | Atrial Fibrillation,9,A7_focal__beam2
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A7_focal__beam2
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__beam2
+Psychology | Person perception,Psychology | Nonverbal communication,8,A7_focal__beam2
+CS | Distributed computing,CS | Parallel computing,13,A7_focal__beam3
+Psychology | Schizophrenia,Medical | Bipolar Disorder,12,A7_focal__beam3
+Medical | Migraine,Medical | Headache,12,A7_focal__beam3
+Medical | Polycythemia Vera,Medical | Myelofibrosis,10,A7_focal__beam3
+ECE | Analog signal processing,ECE | Operational amplifier,9,A7_focal__beam3
+Psychology | Depression,Medical | Bipolar Disorder,9,A7_focal__beam3
+Psychology | Depression,Medical | Atrial Fibrillation,9,A7_focal__beam3
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A7_focal__beam3
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__beam3
+Psychology | Person perception,Psychology | Nonverbal communication,8,A7_focal__beam3
+CS | Distributed computing,CS | Parallel computing,13,A7_focal__full
+Psychology | Schizophrenia,Medical | Bipolar Disorder,12,A7_focal__full
+Medical | Migraine,Medical | Headache,12,A7_focal__full
+Medical | Polycythemia Vera,Medical | Myelofibrosis,10,A7_focal__full
+ECE | Analog signal processing,ECE | Operational amplifier,9,A7_focal__full
+Psychology | Depression,Medical | Bipolar Disorder,9,A7_focal__full
+Psychology | Depression,Medical | Atrial Fibrillation,9,A7_focal__full
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A7_focal__full
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__full
+Psychology | Person perception,Psychology | Nonverbal communication,8,A7_focal__full
+Medical | Migraine,Medical | Headache,13,A7_focal__flat
+Medical | Anxiety,Psychology | Depression,13,A7_focal__flat
+Medical | Headache,Medical | Migraine,10,A7_focal__flat
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,10,A7_focal__flat
+biochemistry | Immunology,Medical | Asthma,9,A7_focal__flat
+Medical | Atrial Fibrillation,Psychology | Depression,8,A7_focal__flat
+Medical | Birth Control,Medical | Emergency Contraception,8,A7_focal__flat
+CS | Distributed computing,CS | Parallel computing,8,A7_focal__flat
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__flat
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A7_focal__flat
+Medical | Migraine,Medical | Headache,13,A7_focal__fusion25
+CS | Distributed computing,CS | Parallel computing,11,A7_focal__fusion25
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A7_focal__fusion25
+Medical | Polycythemia Vera,Medical | Myelofibrosis,9,A7_focal__fusion25
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A7_focal__fusion25
+biochemistry | Immunology,Medical | Asthma,8,A7_focal__fusion25
+Medical | Anxiety,Psychology | Depression,8,A7_focal__fusion25
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A7_focal__fusion25
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,A7_focal__fusion25
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,7,A7_focal__fusion25
+Medical | Migraine,Medical | Headache,14,A7_focal__fusion50
+Medical | Anxiety,Psychology | Depression,10,A7_focal__fusion50
+CS | Distributed computing,CS | Parallel computing,10,A7_focal__fusion50
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A7_focal__fusion50
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A7_focal__fusion50
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A7_focal__fusion50
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,A7_focal__fusion50
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__fusion50
+Medical | Headache,Medical | Migraine,8,A7_focal__fusion50
+biochemistry | Immunology,Medical | Asthma,8,A7_focal__fusion50
+Medical | Migraine,Medical | Headache,14,A7_focal__fusion75
+Medical | Anxiety,Psychology | Depression,11,A7_focal__fusion75
+biochemistry | Immunology,Medical | Asthma,9,A7_focal__fusion75
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__fusion75
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,8,A7_focal__fusion75
+CS | Distributed computing,CS | Parallel computing,8,A7_focal__fusion75
+Medical | Headache,Medical | Migraine,8,A7_focal__fusion75
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A7_focal__fusion75
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,A7_focal__fusion75
+Medical | Birth Control,Medical | Emergency Contraception,8,A7_focal__fusion75
+CS | Distributed computing,CS | Parallel computing,13,A7_focal__ts_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,12,A7_focal__ts_sel
+Medical | Migraine,Medical | Headache,12,A7_focal__ts_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,10,A7_focal__ts_sel
+ECE | Analog signal processing,ECE | Operational amplifier,9,A7_focal__ts_sel
+Psychology | Depression,Medical | Bipolar Disorder,9,A7_focal__ts_sel
+Psychology | Depression,Medical | Atrial Fibrillation,9,A7_focal__ts_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,9,A7_focal__ts_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__ts_sel
+Psychology | Person perception,Psychology | Nonverbal communication,8,A7_focal__ts_sel
+Medical | Migraine,Medical | Headache,14,A7_focal__fusion_sel
+Medical | Anxiety,Psychology | Depression,10,A7_focal__fusion_sel
+CS | Distributed computing,CS | Parallel computing,10,A7_focal__fusion_sel
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A7_focal__fusion_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A7_focal__fusion_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A7_focal__fusion_sel
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,A7_focal__fusion_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__fusion_sel
+Medical | Headache,Medical | Migraine,8,A7_focal__fusion_sel
+biochemistry | Immunology,Medical | Asthma,8,A7_focal__fusion_sel
+Medical | Migraine,Medical | Headache,14,A7_focal__all_sel
+Medical | Anxiety,Psychology | Depression,10,A7_focal__all_sel
+CS | Distributed computing,CS | Parallel computing,10,A7_focal__all_sel
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,A7_focal__all_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,A7_focal__all_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,A7_focal__all_sel
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,A7_focal__all_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A7_focal__all_sel
+Medical | Headache,Medical | Migraine,8,A7_focal__all_sel
+biochemistry | Immunology,Medical | Asthma,8,A7_focal__all_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,14,A11_kl_focal__beam1
+Medical | Migraine,Medical | Headache,12,A11_kl_focal__beam1
+Psychology | Depression,Medical | Bipolar Disorder,11,A11_kl_focal__beam1
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A11_kl_focal__beam1
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A11_kl_focal__beam1
+biochemistry | Genetics,biochemistry | Immunology,8,A11_kl_focal__beam1
+CS | Distributed computing,CS | Parallel computing,8,A11_kl_focal__beam1
+biochemistry | Immunology,Medical | Asthma,8,A11_kl_focal__beam1
+Medical | Addiction,Medical | Smoking Cessation,7,A11_kl_focal__beam1
+Medical | Ankylosing Spondylitis,Medical | Psoriatic Arthritis,7,A11_kl_focal__beam1
+Psychology | Schizophrenia,Medical | Bipolar Disorder,15,A11_kl_focal__beam2
+Psychology | Depression,Medical | Bipolar Disorder,12,A11_kl_focal__beam2
+Medical | Migraine,Medical | Headache,12,A11_kl_focal__beam2
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A11_kl_focal__beam2
+CS | Distributed computing,CS | Parallel computing,8,A11_kl_focal__beam2
+biochemistry | Genetics,biochemistry | Immunology,8,A11_kl_focal__beam2
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,A11_kl_focal__beam2
+Medical | Addiction,Medical | Smoking Cessation,7,A11_kl_focal__beam2
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,7,A11_kl_focal__beam2
+Medical | Birth Control,Medical | Emergency Contraception,7,A11_kl_focal__beam2
+Psychology | Schizophrenia,Medical | Bipolar Disorder,15,A11_kl_focal__beam3
+Medical | Migraine,Medical | Headache,12,A11_kl_focal__beam3
+Psychology | Depression,Medical | Bipolar Disorder,12,A11_kl_focal__beam3
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A11_kl_focal__beam3
+biochemistry | Genetics,biochemistry | Immunology,8,A11_kl_focal__beam3
+CS | Distributed computing,CS | Parallel computing,8,A11_kl_focal__beam3
+biochemistry | Immunology,Medical | Asthma,7,A11_kl_focal__beam3
+Medical | Birth Control,Medical | Emergency Contraception,7,A11_kl_focal__beam3
+Medical | Ankylosing Spondylitis,Medical | Psoriatic Arthritis,7,A11_kl_focal__beam3
+Medical | Atopic Dermatitis,Medical | Asthma,7,A11_kl_focal__beam3
+Psychology | Schizophrenia,Medical | Bipolar Disorder,15,A11_kl_focal__full
+Psychology | Depression,Medical | Bipolar Disorder,12,A11_kl_focal__full
+Medical | Migraine,Medical | Headache,12,A11_kl_focal__full
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A11_kl_focal__full
+CS | Distributed computing,CS | Parallel computing,8,A11_kl_focal__full
+biochemistry | Genetics,biochemistry | Immunology,8,A11_kl_focal__full
+Medical | Addiction,Medical | Smoking Cessation,7,A11_kl_focal__full
+Medical | Ankylosing Spondylitis,Medical | Psoriatic Arthritis,7,A11_kl_focal__full
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,7,A11_kl_focal__full
+Medical | Birth Control,Medical | Emergency Contraception,7,A11_kl_focal__full
+Medical | Migraine,Medical | Headache,14,A11_kl_focal__flat
+Medical | Anxiety,Psychology | Depression,13,A11_kl_focal__flat
+Medical | Atrial Fibrillation,Psychology | Depression,11,A11_kl_focal__flat
+CS | Distributed computing,CS | Parallel computing,9,A11_kl_focal__flat
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A11_kl_focal__flat
+biochemistry | Molecular biology,biochemistry | Enzymology,7,A11_kl_focal__flat
+Medical | Birth Control,Medical | Emergency Contraception,7,A11_kl_focal__flat
+biochemistry | Immunology,Medical | Asthma,7,A11_kl_focal__flat
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,A11_kl_focal__flat
+Medical | Headache,Medical | Migraine,7,A11_kl_focal__flat
+Medical | Migraine,Medical | Headache,13,A11_kl_focal__fusion25
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,A11_kl_focal__fusion25
+CS | Distributed computing,CS | Parallel computing,9,A11_kl_focal__fusion25
+Psychology | Depression,Medical | Bipolar Disorder,9,A11_kl_focal__fusion25
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A11_kl_focal__fusion25
+biochemistry | Immunology,Medical | Asthma,8,A11_kl_focal__fusion25
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A11_kl_focal__fusion25
+Medical | Headache,Medical | Migraine,7,A11_kl_focal__fusion25
+biochemistry | Genetics,biochemistry | Immunology,7,A11_kl_focal__fusion25
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,7,A11_kl_focal__fusion25
+Medical | Migraine,Medical | Headache,14,A11_kl_focal__fusion50
+CS | Distributed computing,CS | Parallel computing,9,A11_kl_focal__fusion50
+Medical | Anxiety,Psychology | Depression,8,A11_kl_focal__fusion50
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A11_kl_focal__fusion50
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A11_kl_focal__fusion50
+biochemistry | Immunology,Medical | Asthma,8,A11_kl_focal__fusion50
+Medical | Autism,Psychology | Social cognition,7,A11_kl_focal__fusion50
+Medical | Atopic Dermatitis,Medical | Asthma,7,A11_kl_focal__fusion50
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A11_kl_focal__fusion50
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,A11_kl_focal__fusion50
+Medical | Migraine,Medical | Headache,14,A11_kl_focal__fusion75
+Medical | Anxiety,Psychology | Depression,11,A11_kl_focal__fusion75
+CS | Distributed computing,CS | Parallel computing,9,A11_kl_focal__fusion75
+biochemistry | Genetics,biochemistry | Molecular biology,8,A11_kl_focal__fusion75
+Medical | Atrial Fibrillation,Psychology | Depression,8,A11_kl_focal__fusion75
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A11_kl_focal__fusion75
+Medical | Bipolar Disorder,Psychology | Schizophrenia,7,A11_kl_focal__fusion75
+Medical | Birth Control,Medical | Emergency Contraception,7,A11_kl_focal__fusion75
+biochemistry | Immunology,Medical | Asthma,7,A11_kl_focal__fusion75
+Medical | Atopic Dermatitis,Medical | Asthma,7,A11_kl_focal__fusion75
+Psychology | Schizophrenia,Medical | Bipolar Disorder,15,A11_kl_focal__ts_sel
+Medical | Migraine,Medical | Headache,12,A11_kl_focal__ts_sel
+Psychology | Depression,Medical | Bipolar Disorder,12,A11_kl_focal__ts_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,9,A11_kl_focal__ts_sel
+biochemistry | Genetics,biochemistry | Immunology,8,A11_kl_focal__ts_sel
+CS | Distributed computing,CS | Parallel computing,8,A11_kl_focal__ts_sel
+biochemistry | Immunology,Medical | Asthma,7,A11_kl_focal__ts_sel
+Medical | Birth Control,Medical | Emergency Contraception,7,A11_kl_focal__ts_sel
+Medical | Ankylosing Spondylitis,Medical | Psoriatic Arthritis,7,A11_kl_focal__ts_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,A11_kl_focal__ts_sel
+Medical | Migraine,Medical | Headache,14,A11_kl_focal__fusion_sel
+CS | Distributed computing,CS | Parallel computing,9,A11_kl_focal__fusion_sel
+Medical | Anxiety,Psychology | Depression,8,A11_kl_focal__fusion_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A11_kl_focal__fusion_sel
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A11_kl_focal__fusion_sel
+biochemistry | Immunology,Medical | Asthma,8,A11_kl_focal__fusion_sel
+Medical | Autism,Psychology | Social cognition,7,A11_kl_focal__fusion_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,A11_kl_focal__fusion_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A11_kl_focal__fusion_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,A11_kl_focal__fusion_sel
+Medical | Migraine,Medical | Headache,14,A11_kl_focal__all_sel
+CS | Distributed computing,CS | Parallel computing,9,A11_kl_focal__all_sel
+Medical | Anxiety,Psychology | Depression,8,A11_kl_focal__all_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,A11_kl_focal__all_sel
+Medical | Psoriasis,Medical | Psoriatic Arthritis,8,A11_kl_focal__all_sel
+biochemistry | Immunology,Medical | Asthma,8,A11_kl_focal__all_sel
+Medical | Autism,Psychology | Social cognition,7,A11_kl_focal__all_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,A11_kl_focal__all_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,A11_kl_focal__all_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,A11_kl_focal__all_sel
+Medical | Migraine,Medical | Headache,13,main__beam3
+Psychology | Schizophrenia,Medical | Bipolar Disorder,11,main__beam3
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,11,main__beam3
+biochemistry | Molecular biology,biochemistry | Enzymology,9,main__beam3
+Medical | Bipolar Disorder,Psychology | Depression,9,main__beam3
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,main__beam3
+CS | Distributed computing,CS | Parallel computing,8,main__beam3
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__beam3
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__beam3
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,main__beam3
+Medical | Migraine,Medical | Headache,13,main__beam2
+Psychology | Schizophrenia,Medical | Bipolar Disorder,11,main__beam2
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,11,main__beam2
+biochemistry | Molecular biology,biochemistry | Enzymology,9,main__beam2
+Medical | Bipolar Disorder,Psychology | Depression,9,main__beam2
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,main__beam2
+CS | Distributed computing,CS | Parallel computing,8,main__beam2
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__beam2
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__beam2
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,main__beam2
+Medical | Migraine,Medical | Headache,13,main__full
+Psychology | Schizophrenia,Medical | Bipolar Disorder,11,main__full
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,11,main__full
+biochemistry | Molecular biology,biochemistry | Enzymology,9,main__full
+Medical | Bipolar Disorder,Psychology | Depression,9,main__full
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,main__full
+CS | Distributed computing,CS | Parallel computing,8,main__full
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__full
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__full
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,main__full
+Medical | Migraine,Medical | Headache,13,main__beam1
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,11,main__beam1
+Psychology | Schizophrenia,Medical | Bipolar Disorder,11,main__beam1
+Medical | Bipolar Disorder,Psychology | Depression,10,main__beam1
+biochemistry | Molecular biology,biochemistry | Enzymology,9,main__beam1
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,main__beam1
+CS | Distributed computing,CS | Parallel computing,8,main__beam1
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__beam1
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,main__beam1
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__beam1
+Medical | Anxiety,Psychology | Depression,14,main__flat
+Medical | Migraine,Medical | Headache,11,main__flat
+Medical | Atrial Fibrillation,Psychology | Depression,10,main__flat
+Civil | Green Building,Psychology | Leadership,9,main__flat
+Medical | Headache,Medical | Migraine,9,main__flat
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,main__flat
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__flat
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,main__flat
+CS | Distributed computing,CS | Parallel computing,8,main__flat
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,main__flat
+Medical | Migraine,Medical | Headache,14,main__fusion25
+Medical | Anxiety,Psychology | Depression,9,main__fusion25
+biochemistry | Molecular biology,biochemistry | Enzymology,9,main__fusion25
+Psychology | Schizophrenia,Medical | Bipolar Disorder,9,main__fusion25
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,main__fusion25
+Medical | Bipolar Disorder,Psychology | Depression,8,main__fusion25
+CS | Distributed computing,CS | Parallel computing,8,main__fusion25
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__fusion25
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,main__fusion25
+Medical | Atrial Fibrillation,Psychology | Depression,7,main__fusion25
+Medical | Migraine,Medical | Headache,13,main__fusion50
+Medical | Anxiety,Psychology | Depression,10,main__fusion50
+CS | Distributed computing,CS | Parallel computing,9,main__fusion50
+biochemistry | Genetics,biochemistry | Immunology,8,main__fusion50
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,main__fusion50
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__fusion50
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,main__fusion50
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,7,main__fusion50
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,main__fusion50
+CS | Computer vision,CS | Computer graphics,7,main__fusion50
+Medical | Anxiety,Psychology | Depression,15,main__fusion75
+Medical | Migraine,Medical | Headache,12,main__fusion75
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__fusion75
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__fusion75
+biochemistry | Molecular biology,biochemistry | Enzymology,8,main__fusion75
+CS | Distributed computing,CS | Parallel computing,8,main__fusion75
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,main__fusion75
+biochemistry | Genetics,biochemistry | Immunology,8,main__fusion75
+biochemistry | Immunology,Medical | Asthma,7,main__fusion75
+Medical | Headache,Medical | Migraine,7,main__fusion75
+Medical | Migraine,Medical | Headache,13,main__ts_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,11,main__ts_sel
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,11,main__ts_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,9,main__ts_sel
+Medical | Bipolar Disorder,Psychology | Depression,9,main__ts_sel
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,8,main__ts_sel
+CS | Distributed computing,CS | Parallel computing,8,main__ts_sel
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__ts_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__ts_sel
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,main__ts_sel
+Medical | Anxiety,Psychology | Depression,15,main__fusion_sel
+Medical | Migraine,Medical | Headache,12,main__fusion_sel
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__fusion_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__fusion_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,main__fusion_sel
+CS | Distributed computing,CS | Parallel computing,8,main__fusion_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,main__fusion_sel
+biochemistry | Genetics,biochemistry | Immunology,8,main__fusion_sel
+biochemistry | Immunology,Medical | Asthma,7,main__fusion_sel
+Medical | Headache,Medical | Migraine,7,main__fusion_sel
+Medical | Anxiety,Psychology | Depression,15,main__all_sel
+Medical | Migraine,Medical | Headache,12,main__all_sel
+Medical | Atrial Fibrillation,Psychology | Depression,8,main__all_sel
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,main__all_sel
+biochemistry | Molecular biology,biochemistry | Enzymology,8,main__all_sel
+CS | Distributed computing,CS | Parallel computing,8,main__all_sel
+Psychology | Schizophrenia,Medical | Bipolar Disorder,8,main__all_sel
+biochemistry | Genetics,biochemistry | Immunology,8,main__all_sel
+biochemistry | Immunology,Medical | Asthma,7,main__all_sel
+Medical | Headache,Medical | Migraine,7,main__all_sel
+Medical | Bipolar Disorder,Psychology | Schizophrenia,15,L512_kl__beam1
+Medical | Migraine,Medical | Headache,12,L512_kl__beam1
+Medical | Anxiety,Psychology | Depression,11,L512_kl__beam1
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__beam1
+CS | Distributed computing,CS | Parallel computing,7,L512_kl__beam1
+Medical | Atrial Fibrillation,Psychology | Depression,7,L512_kl__beam1
+biochemistry | Molecular biology,biochemistry | Cell biology,7,L512_kl__beam1
+Medical | Bipolar Disorder,Psychology | Depression,7,L512_kl__beam1
+Medical | Headache,Medical | Migraine,7,L512_kl__beam1
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,L512_kl__beam1
+Medical | Bipolar Disorder,Psychology | Schizophrenia,15,L512_kl__beam2
+Medical | Migraine,Medical | Headache,12,L512_kl__beam2
+Medical | Anxiety,Psychology | Depression,11,L512_kl__beam2
+Medical | Atrial Fibrillation,Psychology | Depression,8,L512_kl__beam2
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__beam2
+CS | Distributed computing,CS | Parallel computing,7,L512_kl__beam2
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,L512_kl__beam2
+Psychology | Depression,Medical | Atrial Fibrillation,7,L512_kl__beam2
+biochemistry | Molecular biology,biochemistry | Cell biology,7,L512_kl__beam2
+Medical | Headache,Medical | Migraine,7,L512_kl__beam2
+Medical | Bipolar Disorder,Psychology | Schizophrenia,15,L512_kl__beam3
+Medical | Migraine,Medical | Headache,12,L512_kl__beam3
+Medical | Anxiety,Psychology | Depression,11,L512_kl__beam3
+Medical | Atrial Fibrillation,Psychology | Depression,8,L512_kl__beam3
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__beam3
+CS | Distributed computing,CS | Parallel computing,7,L512_kl__beam3
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,L512_kl__beam3
+Psychology | Depression,Medical | Atrial Fibrillation,7,L512_kl__beam3
+biochemistry | Molecular biology,biochemistry | Cell biology,7,L512_kl__beam3
+Medical | Headache,Medical | Migraine,7,L512_kl__beam3
+Medical | Bipolar Disorder,Psychology | Schizophrenia,15,L512_kl__full
+Medical | Migraine,Medical | Headache,12,L512_kl__full
+Medical | Anxiety,Psychology | Depression,11,L512_kl__full
+Medical | Atrial Fibrillation,Psychology | Depression,8,L512_kl__full
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__full
+CS | Distributed computing,CS | Parallel computing,7,L512_kl__full
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,L512_kl__full
+Psychology | Depression,Medical | Atrial Fibrillation,7,L512_kl__full
+biochemistry | Molecular biology,biochemistry | Cell biology,7,L512_kl__full
+Medical | Headache,Medical | Migraine,7,L512_kl__full
+Medical | Migraine,Medical | Headache,14,L512_kl__flat
+Medical | Anxiety,Psychology | Depression,13,L512_kl__flat
+Medical | Atrial Fibrillation,Psychology | Depression,12,L512_kl__flat
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,L512_kl__flat
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__flat
+biochemistry | Enzymology,biochemistry | Molecular biology,7,L512_kl__flat
+Medical | Autism,Psychology | Social cognition,7,L512_kl__flat
+Medical | Bipolar Disorder,Psychology | Schizophrenia,7,L512_kl__flat
+CS | Distributed computing,CS | Parallel computing,7,L512_kl__flat
+Medical | Atopic Dermatitis,Medical | Asthma,7,L512_kl__flat
+Medical | Bipolar Disorder,Psychology | Schizophrenia,16,L512_kl__fusion25
+Medical | Migraine,Medical | Headache,12,L512_kl__fusion25
+Medical | Anxiety,Psychology | Depression,11,L512_kl__fusion25
+Medical | Atrial Fibrillation,Psychology | Depression,8,L512_kl__fusion25
+biochemistry | Molecular biology,biochemistry | Cell biology,7,L512_kl__fusion25
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__fusion25
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,L512_kl__fusion25
+CS | Distributed computing,CS | Parallel computing,7,L512_kl__fusion25
+Medical | Atopic Dermatitis,Medical | Asthma,7,L512_kl__fusion25
+Medical | Ankylosing Spondylitis,Medical | Psoriatic Arthritis,6,L512_kl__fusion25
+Medical | Migraine,Medical | Headache,13,L512_kl__fusion50
+Medical | Anxiety,Psychology | Depression,11,L512_kl__fusion50
+Medical | Bipolar Disorder,Psychology | Schizophrenia,9,L512_kl__fusion50
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,L512_kl__fusion50
+Medical | Atrial Fibrillation,Psychology | Depression,8,L512_kl__fusion50
+Medical | Atopic Dermatitis,Medical | Asthma,7,L512_kl__fusion50
+MAE | Fluid mechanics,MAE | Hydraulics,7,L512_kl__fusion50
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__fusion50
+CS | Distributed computing,CS | Parallel computing,6,L512_kl__fusion50
+Psychology | Person perception,Psychology | Nonverbal communication,6,L512_kl__fusion50
+Medical | Anxiety,Psychology | Depression,14,L512_kl__fusion75
+Medical | Migraine,Medical | Headache,14,L512_kl__fusion75
+Medical | Atrial Fibrillation,Psychology | Depression,12,L512_kl__fusion75
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,L512_kl__fusion75
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,L512_kl__fusion75
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__fusion75
+MAE | Fluid mechanics,MAE | Hydraulics,7,L512_kl__fusion75
+Medical | Autism,Psychology | Social cognition,7,L512_kl__fusion75
+Medical | Atopic Dermatitis,Medical | Asthma,7,L512_kl__fusion75
+Psychology | Person perception,Psychology | Nonverbal communication,6,L512_kl__fusion75
+Medical | Bipolar Disorder,Psychology | Schizophrenia,15,L512_kl__ts_sel
+Medical | Migraine,Medical | Headache,12,L512_kl__ts_sel
+Medical | Anxiety,Psychology | Depression,11,L512_kl__ts_sel
+Medical | Atrial Fibrillation,Psychology | Depression,8,L512_kl__ts_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__ts_sel
+CS | Distributed computing,CS | Parallel computing,7,L512_kl__ts_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,7,L512_kl__ts_sel
+Psychology | Depression,Medical | Atrial Fibrillation,7,L512_kl__ts_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,7,L512_kl__ts_sel
+Medical | Headache,Medical | Migraine,7,L512_kl__ts_sel
+Medical | Anxiety,Psychology | Depression,14,L512_kl__fusion_sel
+Medical | Migraine,Medical | Headache,14,L512_kl__fusion_sel
+Medical | Atrial Fibrillation,Psychology | Depression,12,L512_kl__fusion_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,L512_kl__fusion_sel
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,L512_kl__fusion_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__fusion_sel
+MAE | Fluid mechanics,MAE | Hydraulics,7,L512_kl__fusion_sel
+Medical | Autism,Psychology | Social cognition,7,L512_kl__fusion_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,L512_kl__fusion_sel
+Psychology | Person perception,Psychology | Nonverbal communication,6,L512_kl__fusion_sel
+Medical | Anxiety,Psychology | Depression,14,L512_kl__all_sel
+Medical | Migraine,Medical | Headache,14,L512_kl__all_sel
+Medical | Atrial Fibrillation,Psychology | Depression,12,L512_kl__all_sel
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,L512_kl__all_sel
+Medical | Bipolar Disorder,Psychology | Schizophrenia,8,L512_kl__all_sel
+Medical | Polycythemia Vera,Medical | Myelofibrosis,7,L512_kl__all_sel
+MAE | Fluid mechanics,MAE | Hydraulics,7,L512_kl__all_sel
+Medical | Autism,Psychology | Social cognition,7,L512_kl__all_sel
+Medical | Atopic Dermatitis,Medical | Asthma,7,L512_kl__all_sel
+Psychology | Person perception,Psychology | Nonverbal communication,6,L512_kl__all_sel
+Medical | Migraine,Medical | Headache,11,tfidf_two_stage
+biochemistry | Immunology,Medical | Asthma,11,tfidf_two_stage
+Psychology | Schizophrenia,Medical | Bipolar Disorder,10,tfidf_two_stage
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,9,tfidf_two_stage
+CS | Bioinformatics,biochemistry | Genetics,9,tfidf_two_stage
+Medical | Polycythemia Vera,Medical | Myelofibrosis,9,tfidf_two_stage
+Medical | Atrial Fibrillation,Medical | Heart Disease,8,tfidf_two_stage
+Medical | Atrial Fibrillation,Psychology | Depression,8,tfidf_two_stage
+biochemistry | Genetics,Medical | Cancer,8,tfidf_two_stage
+ECE | System identification,CS | Machine learning,8,tfidf_two_stage
+biochemistry | Molecular biology,biochemistry | Polymerase chain reaction,12,tfidf_flat
+Medical | Migraine,Medical | Headache,11,tfidf_flat
+Medical | Anxiety,Psychology | Depression,10,tfidf_flat
+Medical | Atrial Fibrillation,Psychology | Depression,10,tfidf_flat
+biochemistry | Molecular biology,biochemistry | Cell biology,10,tfidf_flat
+CS | Computer vision,CS | Image processing,8,tfidf_flat
+Medical | Polycythemia Vera,Medical | Myelofibrosis,8,tfidf_flat
+Medical | Myelofibrosis,Medical | Polycythemia Vera,8,tfidf_flat
+Psychology | Borderline personality disorder,Psychology | Antisocial personality disorder,7,tfidf_flat
+CS | Bioinformatics,biochemistry | Genetics,6,tfidf_flat

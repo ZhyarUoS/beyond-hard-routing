@@ -1,0 +1,87 @@
+system,published,metric,ours,published_value,diff_pp,test_sampling_se_pp,note
+A1_no_mutual__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8914,0.9077,-1.63,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8914,0.9018,-1.04,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__beam1,HDLTex (2017),hdltex_acc,0.8817,0.8607,2.1,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.8861,0.9077,-2.16,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.8861,0.9018,-1.57,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__beam2,HDLTex (2017),hdltex_acc,0.8819,0.8607,2.12,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8865,0.9077,-2.12,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8865,0.9018,-1.53,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__beam3,HDLTex (2017),hdltex_acc,0.8819,0.8607,2.12,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8865,0.9077,-2.12,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8865,0.9018,-1.53,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8858,0.9077,-2.19,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8858,0.9018,-1.6,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__full,HDLTex (2017),hdltex_acc,0.8819,0.8607,2.12,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8865,0.9077,-2.12,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8865,0.9018,-1.53,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8928,0.9077,-1.49,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8928,0.9018,-0.9,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8925,0.9077,-1.52,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8925,0.9018,-0.93,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8912,0.9077,-1.65,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8912,0.9018,-1.06,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8914,0.9077,-1.63,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8914,0.9018,-1.04,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__ts_sel,HDLTex (2017),hdltex_acc,0.8817,0.8607,2.1,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8861,0.9077,-2.16,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8861,0.9018,-1.57,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.893,0.9077,-1.47,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.893,0.9018,-0.88,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__beam1,HDLTex (2017),hdltex_acc,0.8804,0.8607,1.97,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.8863,0.9077,-2.14,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.8863,0.9018,-1.55,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__beam2,HDLTex (2017),hdltex_acc,0.881,0.8607,2.03,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8869,0.9077,-2.08,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8869,0.9018,-1.49,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__beam3,HDLTex (2017),hdltex_acc,0.881,0.8607,2.03,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8869,0.9077,-2.08,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8869,0.9018,-1.49,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8881,0.9077,-1.96,0.64,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8881,0.9018,-1.37,0.64,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__full,HDLTex (2017),hdltex_acc,0.881,0.8607,2.03,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8869,0.9077,-2.08,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8869,0.9018,-1.49,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8914,0.9077,-1.63,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8914,0.9018,-1.04,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8947,0.9077,-1.3,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8947,0.9018,-0.71,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.893,0.9077,-1.47,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.893,0.9018,-0.88,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.893,0.9077,-1.47,0.63,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.893,0.9018,-0.88,0.63,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__ts_sel,HDLTex (2017),hdltex_acc,0.8809,0.8607,2.02,0.66,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8868,0.9077,-2.09,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8868,0.9018,-1.5,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8857,0.9077,-2.2,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8857,0.9018,-1.61,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__beam1,HDLTex (2017),hdltex_acc,0.8734,0.8607,1.27,0.68,"L1 x L2 under oracle routing; own splits, no validation set"
+A9_sci_sci_indep__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.8786,0.9077,-2.91,0.67,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.8786,0.9018,-2.32,0.67,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__beam2,HDLTex (2017),hdltex_acc,0.8736,0.8607,1.29,0.68,"L1 x L2 under oracle routing; own splits, no validation set"
+A9_sci_sci_indep__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8789,0.9077,-2.88,0.67,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8789,0.9018,-2.29,0.67,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__beam3,HDLTex (2017),hdltex_acc,0.8736,0.8607,1.29,0.68,"L1 x L2 under oracle routing; own splits, no validation set"
+A9_sci_sci_indep__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8789,0.9077,-2.88,0.67,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8789,0.9018,-2.29,0.67,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8833,0.9077,-2.44,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8833,0.9018,-1.85,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__full,HDLTex (2017),hdltex_acc,0.8736,0.8607,1.29,0.68,"L1 x L2 under oracle routing; own splits, no validation set"
+A9_sci_sci_indep__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8789,0.9077,-2.88,0.67,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8789,0.9018,-2.29,0.67,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8871,0.9077,-2.06,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8871,0.9018,-1.47,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8888,0.9077,-1.89,0.64,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8888,0.9018,-1.3,0.64,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8861,0.9077,-2.16,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8861,0.9018,-1.57,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8854,0.9077,-2.23,0.65,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8854,0.9018,-1.64,0.65,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A9_sci_sci_indep__ts_sel,HDLTex (2017),hdltex_acc,0.8734,0.8607,1.27,0.68,"L1 x L2 under oracle routing; own splits, no validation set"
+A9_sci_sci_indep__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8786,0.9077,-2.91,0.67,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A9_sci_sci_indep__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8786,0.9018,-2.32,0.67,"SciBERT-BioBERT mutual learning, flat fine-grained"
+tfidf_flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8707,0.9077,-3.7,0.68,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+tfidf_flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8707,0.9018,-3.11,0.68,"SciBERT-BioBERT mutual learning, flat fine-grained"
+tfidf_two_stage,HDLTex (2017),hdltex_acc,0.8357,0.8607,-2.5,0.76,"L1 x L2 under oracle routing; own splits, no validation set"
+tfidf_two_stage,"Mutual Learning paper, hierarchical",leaf_acc,0.8412,0.9077,-6.65,0.75,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+tfidf_two_stage,"Mutual Learning paper, flat leaf",leaf_acc,0.8412,0.9018,-6.06,0.75,"SciBERT-BioBERT mutual learning, flat fine-grained"

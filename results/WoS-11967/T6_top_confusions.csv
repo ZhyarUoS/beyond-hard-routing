@@ -1,0 +1,351 @@
+true,predicted,docs,system
+MAE | Fluid mechanics,MAE | Hydraulics,13,A9_sci_sci_indep__beam1
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__beam1
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A9_sci_sci_indep__beam1
+Psychology | Prejudice,Psychology | Person perception,7,A9_sci_sci_indep__beam1
+Psychology | Nonverbal communication,Psychology | Social cognition,7,A9_sci_sci_indep__beam1
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,6,A9_sci_sci_indep__beam1
+biochemistry | Molecular biology,biochemistry | Genetics,5,A9_sci_sci_indep__beam1
+Medical | Anxiety,Medical | Addiction,5,A9_sci_sci_indep__beam1
+CS | Operating systems,CS | network security,5,A9_sci_sci_indep__beam1
+Psychology | Nonverbal communication,Psychology | Person perception,5,A9_sci_sci_indep__beam1
+MAE | Fluid mechanics,MAE | Hydraulics,13,A9_sci_sci_indep__beam2
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__beam2
+Psychology | Nonverbal communication,Psychology | Social cognition,7,A9_sci_sci_indep__beam2
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A9_sci_sci_indep__beam2
+Psychology | Prejudice,Psychology | Person perception,7,A9_sci_sci_indep__beam2
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,6,A9_sci_sci_indep__beam2
+Medical | Anxiety,Medical | Addiction,5,A9_sci_sci_indep__beam2
+biochemistry | Molecular biology,biochemistry | Genetics,5,A9_sci_sci_indep__beam2
+Psychology | Nonverbal communication,Psychology | Person perception,5,A9_sci_sci_indep__beam2
+biochemistry | Cell biology,biochemistry | Molecular biology,5,A9_sci_sci_indep__beam2
+MAE | Fluid mechanics,MAE | Hydraulics,13,A9_sci_sci_indep__beam3
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__beam3
+Psychology | Nonverbal communication,Psychology | Social cognition,7,A9_sci_sci_indep__beam3
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A9_sci_sci_indep__beam3
+Psychology | Prejudice,Psychology | Person perception,7,A9_sci_sci_indep__beam3
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,6,A9_sci_sci_indep__beam3
+Medical | Anxiety,Medical | Addiction,5,A9_sci_sci_indep__beam3
+biochemistry | Molecular biology,biochemistry | Genetics,5,A9_sci_sci_indep__beam3
+Psychology | Nonverbal communication,Psychology | Person perception,5,A9_sci_sci_indep__beam3
+biochemistry | Cell biology,biochemistry | Molecular biology,5,A9_sci_sci_indep__beam3
+MAE | Fluid mechanics,MAE | Hydraulics,13,A9_sci_sci_indep__full
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__full
+Psychology | Nonverbal communication,Psychology | Social cognition,7,A9_sci_sci_indep__full
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A9_sci_sci_indep__full
+Psychology | Prejudice,Psychology | Person perception,7,A9_sci_sci_indep__full
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,6,A9_sci_sci_indep__full
+Medical | Anxiety,Medical | Addiction,5,A9_sci_sci_indep__full
+biochemistry | Molecular biology,biochemistry | Genetics,5,A9_sci_sci_indep__full
+Psychology | Nonverbal communication,Psychology | Person perception,5,A9_sci_sci_indep__full
+biochemistry | Cell biology,biochemistry | Molecular biology,5,A9_sci_sci_indep__full
+Psychology | Person perception,Psychology | Social cognition,11,A9_sci_sci_indep__flat
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__flat
+biochemistry | Molecular biology,biochemistry | Cell biology,8,A9_sci_sci_indep__flat
+Psychology | Person perception,Psychology | Prejudice,8,A9_sci_sci_indep__flat
+MAE | Fluid mechanics,MAE | Hydraulics,7,A9_sci_sci_indep__flat
+CS | Machine learning,CS | Computer vision,7,A9_sci_sci_indep__flat
+Medical | Anxiety,Medical | Addiction,7,A9_sci_sci_indep__flat
+biochemistry | Immunology,Medical | Allergies,5,A9_sci_sci_indep__flat
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A9_sci_sci_indep__flat
+Psychology | Social cognition,Psychology | Nonverbal communication,5,A9_sci_sci_indep__flat
+MAE | Fluid mechanics,MAE | Hydraulics,11,A9_sci_sci_indep__fusion25
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__fusion25
+biochemistry | Molecular biology,biochemistry | Cell biology,6,A9_sci_sci_indep__fusion25
+biochemistry | Molecular biology,biochemistry | Genetics,6,A9_sci_sci_indep__fusion25
+Medical | Anxiety,Medical | Addiction,6,A9_sci_sci_indep__fusion25
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A9_sci_sci_indep__fusion25
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,5,A9_sci_sci_indep__fusion25
+biochemistry | Immunology,biochemistry | Cell biology,5,A9_sci_sci_indep__fusion25
+Psychology | Person perception,Psychology | Social cognition,5,A9_sci_sci_indep__fusion25
+biochemistry | Cell biology,biochemistry | Molecular biology,5,A9_sci_sci_indep__fusion25
+MAE | Fluid mechanics,MAE | Hydraulics,8,A9_sci_sci_indep__fusion50
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__fusion50
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A9_sci_sci_indep__fusion50
+Psychology | Person perception,Psychology | Social cognition,6,A9_sci_sci_indep__fusion50
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A9_sci_sci_indep__fusion50
+biochemistry | Molecular biology,biochemistry | Genetics,6,A9_sci_sci_indep__fusion50
+Medical | Anxiety,Medical | Addiction,6,A9_sci_sci_indep__fusion50
+Psychology | Social cognition,Psychology | Nonverbal communication,5,A9_sci_sci_indep__fusion50
+Psychology | Nonverbal communication,Psychology | Person perception,5,A9_sci_sci_indep__fusion50
+biochemistry | Immunology,biochemistry | Cell biology,5,A9_sci_sci_indep__fusion50
+Psychology | Person perception,Psychology | Social cognition,9,A9_sci_sci_indep__fusion75
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__fusion75
+biochemistry | Molecular biology,biochemistry | Cell biology,8,A9_sci_sci_indep__fusion75
+MAE | Fluid mechanics,MAE | Hydraulics,7,A9_sci_sci_indep__fusion75
+Medical | Anxiety,Medical | Addiction,7,A9_sci_sci_indep__fusion75
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A9_sci_sci_indep__fusion75
+biochemistry | Molecular biology,biochemistry | Genetics,6,A9_sci_sci_indep__fusion75
+CS | Machine learning,CS | Computer vision,6,A9_sci_sci_indep__fusion75
+Psychology | Person perception,Psychology | Prejudice,6,A9_sci_sci_indep__fusion75
+Psychology | Social cognition,Psychology | Nonverbal communication,5,A9_sci_sci_indep__fusion75
+MAE | Fluid mechanics,MAE | Hydraulics,13,A9_sci_sci_indep__ts_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__ts_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A9_sci_sci_indep__ts_sel
+Psychology | Prejudice,Psychology | Person perception,7,A9_sci_sci_indep__ts_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,7,A9_sci_sci_indep__ts_sel
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,6,A9_sci_sci_indep__ts_sel
+biochemistry | Molecular biology,biochemistry | Genetics,5,A9_sci_sci_indep__ts_sel
+Medical | Anxiety,Medical | Addiction,5,A9_sci_sci_indep__ts_sel
+CS | Operating systems,CS | network security,5,A9_sci_sci_indep__ts_sel
+Psychology | Nonverbal communication,Psychology | Person perception,5,A9_sci_sci_indep__ts_sel
+Psychology | Person perception,Psychology | Social cognition,9,A9_sci_sci_indep__fusion_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__fusion_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,8,A9_sci_sci_indep__fusion_sel
+MAE | Fluid mechanics,MAE | Hydraulics,7,A9_sci_sci_indep__fusion_sel
+Medical | Anxiety,Medical | Addiction,7,A9_sci_sci_indep__fusion_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A9_sci_sci_indep__fusion_sel
+biochemistry | Molecular biology,biochemistry | Genetics,6,A9_sci_sci_indep__fusion_sel
+CS | Machine learning,CS | Computer vision,6,A9_sci_sci_indep__fusion_sel
+Psychology | Person perception,Psychology | Prejudice,6,A9_sci_sci_indep__fusion_sel
+Psychology | Social cognition,Psychology | Nonverbal communication,5,A9_sci_sci_indep__fusion_sel
+Psychology | Person perception,Psychology | Social cognition,9,A9_sci_sci_indep__all_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A9_sci_sci_indep__all_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,8,A9_sci_sci_indep__all_sel
+MAE | Fluid mechanics,MAE | Hydraulics,7,A9_sci_sci_indep__all_sel
+Medical | Anxiety,Medical | Addiction,7,A9_sci_sci_indep__all_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A9_sci_sci_indep__all_sel
+biochemistry | Molecular biology,biochemistry | Genetics,6,A9_sci_sci_indep__all_sel
+CS | Machine learning,CS | Computer vision,6,A9_sci_sci_indep__all_sel
+Psychology | Person perception,Psychology | Prejudice,6,A9_sci_sci_indep__all_sel
+Psychology | Social cognition,Psychology | Nonverbal communication,5,A9_sci_sci_indep__all_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A1_no_mutual__all_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,7,A1_no_mutual__all_sel
+Psychology | Person perception,Psychology | Social cognition,6,A1_no_mutual__all_sel
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__all_sel
+biochemistry | Immunology,Medical | Allergies,6,A1_no_mutual__all_sel
+CS | Machine learning,CS | Computer vision,5,A1_no_mutual__all_sel
+biochemistry | Genetics,biochemistry | Molecular biology,5,A1_no_mutual__all_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A1_no_mutual__all_sel
+MAE | Fluid mechanics,MAE | Hydraulics,5,A1_no_mutual__all_sel
+Psychology | Social cognition,Psychology | Prosocial behavior,5,A1_no_mutual__all_sel
+MAE | Fluid mechanics,MAE | Hydraulics,9,A1_no_mutual__beam1
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A1_no_mutual__beam1
+Psychology | Nonverbal communication,Psychology | Social cognition,8,A1_no_mutual__beam1
+Psychology | Prejudice,Psychology | Person perception,6,A1_no_mutual__beam1
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__beam1
+Medical | Anxiety,Medical | Addiction,5,A1_no_mutual__beam1
+biochemistry | Molecular biology,biochemistry | Cell biology,5,A1_no_mutual__beam1
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__beam1
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,4,A1_no_mutual__beam1
+biochemistry | Immunology,Medical | Allergies,4,A1_no_mutual__beam1
+MAE | Fluid mechanics,MAE | Hydraulics,9,A1_no_mutual__beam2
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A1_no_mutual__beam2
+Psychology | Nonverbal communication,Psychology | Social cognition,8,A1_no_mutual__beam2
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__beam2
+Medical | Anxiety,Medical | Addiction,5,A1_no_mutual__beam2
+Psychology | Prejudice,Psychology | Person perception,5,A1_no_mutual__beam2
+biochemistry | Molecular biology,biochemistry | Cell biology,5,A1_no_mutual__beam2
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__beam2
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,4,A1_no_mutual__beam2
+biochemistry | Immunology,Medical | Allergies,4,A1_no_mutual__beam2
+MAE | Fluid mechanics,MAE | Hydraulics,9,A1_no_mutual__beam3
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A1_no_mutual__beam3
+Psychology | Nonverbal communication,Psychology | Social cognition,8,A1_no_mutual__beam3
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__beam3
+Medical | Anxiety,Medical | Addiction,5,A1_no_mutual__beam3
+Psychology | Prejudice,Psychology | Person perception,5,A1_no_mutual__beam3
+biochemistry | Molecular biology,biochemistry | Cell biology,5,A1_no_mutual__beam3
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__beam3
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,4,A1_no_mutual__beam3
+biochemistry | Immunology,Medical | Allergies,4,A1_no_mutual__beam3
+biochemistry | Immunology,Medical | Ankylosing Spondylitis,9,A1_no_mutual__flat
+biochemistry | Molecular biology,biochemistry | Cell biology,8,A1_no_mutual__flat
+biochemistry | Immunology,Medical | Allergies,8,A1_no_mutual__flat
+biochemistry | Molecular biology,biochemistry | Genetics,6,A1_no_mutual__flat
+Psychology | Prosocial behavior,Psychology | Social cognition,5,A1_no_mutual__flat
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A1_no_mutual__flat
+Psychology | Nonverbal communication,Psychology | Person perception,5,A1_no_mutual__flat
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__flat
+Psychology | Person perception,Psychology | Nonverbal communication,4,A1_no_mutual__flat
+biochemistry | Immunology,biochemistry | Cell biology,4,A1_no_mutual__flat
+MAE | Fluid mechanics,MAE | Hydraulics,9,A1_no_mutual__full
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A1_no_mutual__full
+Psychology | Nonverbal communication,Psychology | Social cognition,8,A1_no_mutual__full
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__full
+Medical | Anxiety,Medical | Addiction,5,A1_no_mutual__full
+Psychology | Prejudice,Psychology | Person perception,5,A1_no_mutual__full
+biochemistry | Molecular biology,biochemistry | Cell biology,5,A1_no_mutual__full
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__full
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,4,A1_no_mutual__full
+biochemistry | Immunology,Medical | Allergies,4,A1_no_mutual__full
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A1_no_mutual__fusion25
+Psychology | Prosocial behavior,Psychology | Social cognition,7,A1_no_mutual__fusion25
+MAE | Fluid mechanics,MAE | Hydraulics,7,A1_no_mutual__fusion25
+Psychology | Nonverbal communication,Psychology | Social cognition,7,A1_no_mutual__fusion25
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__fusion25
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__fusion25
+biochemistry | Immunology,Medical | Allergies,4,A1_no_mutual__fusion25
+biochemistry | Molecular biology,biochemistry | Genetics,4,A1_no_mutual__fusion25
+biochemistry | Cell biology,biochemistry | Molecular biology,4,A1_no_mutual__fusion25
+Psychology | Prejudice,Psychology | Person perception,4,A1_no_mutual__fusion25
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A1_no_mutual__fusion50
+Psychology | Prosocial behavior,Psychology | Social cognition,7,A1_no_mutual__fusion50
+Psychology | Person perception,Psychology | Social cognition,6,A1_no_mutual__fusion50
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__fusion50
+biochemistry | Immunology,Medical | Allergies,6,A1_no_mutual__fusion50
+CS | Machine learning,CS | Computer vision,5,A1_no_mutual__fusion50
+biochemistry | Genetics,biochemistry | Molecular biology,5,A1_no_mutual__fusion50
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A1_no_mutual__fusion50
+MAE | Fluid mechanics,MAE | Hydraulics,5,A1_no_mutual__fusion50
+Psychology | Social cognition,Psychology | Prosocial behavior,5,A1_no_mutual__fusion50
+biochemistry | Molecular biology,biochemistry | Cell biology,8,A1_no_mutual__fusion75
+biochemistry | Immunology,Medical | Allergies,7,A1_no_mutual__fusion75
+Psychology | Prosocial behavior,Psychology | Social cognition,6,A1_no_mutual__fusion75
+biochemistry | Genetics,biochemistry | Molecular biology,5,A1_no_mutual__fusion75
+Psychology | Social cognition,Psychology | Prosocial behavior,5,A1_no_mutual__fusion75
+biochemistry | Molecular biology,biochemistry | Genetics,5,A1_no_mutual__fusion75
+Psychology | Nonverbal communication,Psychology | Person perception,5,A1_no_mutual__fusion75
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__fusion75
+Psychology | Nonverbal communication,Psychology | Social cognition,4,A1_no_mutual__fusion75
+Psychology | Social cognition,Psychology | Nonverbal communication,4,A1_no_mutual__fusion75
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A1_no_mutual__fusion_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,7,A1_no_mutual__fusion_sel
+Psychology | Person perception,Psychology | Social cognition,6,A1_no_mutual__fusion_sel
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__fusion_sel
+biochemistry | Immunology,Medical | Allergies,6,A1_no_mutual__fusion_sel
+CS | Machine learning,CS | Computer vision,5,A1_no_mutual__fusion_sel
+biochemistry | Genetics,biochemistry | Molecular biology,5,A1_no_mutual__fusion_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A1_no_mutual__fusion_sel
+MAE | Fluid mechanics,MAE | Hydraulics,5,A1_no_mutual__fusion_sel
+Psychology | Social cognition,Psychology | Prosocial behavior,5,A1_no_mutual__fusion_sel
+MAE | Fluid mechanics,MAE | Hydraulics,9,A1_no_mutual__ts_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A1_no_mutual__ts_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,8,A1_no_mutual__ts_sel
+Psychology | Prejudice,Psychology | Person perception,6,A1_no_mutual__ts_sel
+Psychology | Nonverbal communication,Psychology | Person perception,6,A1_no_mutual__ts_sel
+Medical | Anxiety,Medical | Addiction,5,A1_no_mutual__ts_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,5,A1_no_mutual__ts_sel
+Psychology | Person perception,Psychology | Social cognition,5,A1_no_mutual__ts_sel
+Psychology | Nonverbal communication,Psychology | Prosocial behavior,4,A1_no_mutual__ts_sel
+biochemistry | Immunology,Medical | Allergies,4,A1_no_mutual__ts_sel
+MAE | Fluid mechanics,MAE | Hydraulics,7,A8_kl__all_sel
+biochemistry | Genetics,biochemistry | Molecular biology,6,A8_kl__all_sel
+biochemistry | Cell biology,biochemistry | Molecular biology,6,A8_kl__all_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,6,A8_kl__all_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,6,A8_kl__all_sel
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__all_sel
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__all_sel
+biochemistry | Molecular biology,biochemistry | Genetics,5,A8_kl__all_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A8_kl__all_sel
+biochemistry | Immunology,Medical | Allergies,5,A8_kl__all_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A8_kl__beam1
+MAE | Fluid mechanics,MAE | Hydraulics,6,A8_kl__beam1
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A8_kl__beam1
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__beam1
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__beam1
+Medical | Anxiety,Medical | Addiction,5,A8_kl__beam1
+biochemistry | Cell biology,biochemistry | Immunology,5,A8_kl__beam1
+MAE | Hydraulics,MAE | Machine design,4,A8_kl__beam1
+biochemistry | Cell biology,biochemistry | Molecular biology,4,A8_kl__beam1
+biochemistry | Molecular biology,biochemistry | Genetics,4,A8_kl__beam1
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A8_kl__beam2
+MAE | Fluid mechanics,MAE | Hydraulics,6,A8_kl__beam2
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A8_kl__beam2
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__beam2
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__beam2
+biochemistry | Cell biology,biochemistry | Immunology,5,A8_kl__beam2
+Medical | Anxiety,Medical | Addiction,5,A8_kl__beam2
+biochemistry | Genetics,biochemistry | Immunology,4,A8_kl__beam2
+CS | Machine learning,CS | Computer vision,4,A8_kl__beam2
+biochemistry | Genetics,biochemistry | Molecular biology,4,A8_kl__beam2
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A8_kl__beam3
+MAE | Fluid mechanics,MAE | Hydraulics,6,A8_kl__beam3
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A8_kl__beam3
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__beam3
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__beam3
+biochemistry | Cell biology,biochemistry | Immunology,5,A8_kl__beam3
+Medical | Anxiety,Medical | Addiction,5,A8_kl__beam3
+biochemistry | Genetics,biochemistry | Immunology,4,A8_kl__beam3
+CS | Machine learning,CS | Computer vision,4,A8_kl__beam3
+biochemistry | Genetics,biochemistry | Molecular biology,4,A8_kl__beam3
+MAE | Fluid mechanics,MAE | Hydraulics,7,A8_kl__flat
+biochemistry | Molecular biology,biochemistry | Cell biology,6,A8_kl__flat
+Psychology | Prosocial behavior,Psychology | Social cognition,6,A8_kl__flat
+biochemistry | Cell biology,biochemistry | Molecular biology,6,A8_kl__flat
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__flat
+biochemistry | Genetics,biochemistry | Molecular biology,6,A8_kl__flat
+biochemistry | Molecular biology,biochemistry | Genetics,5,A8_kl__flat
+Psychology | Person perception,Psychology | Social cognition,5,A8_kl__flat
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A8_kl__flat
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__flat
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A8_kl__full
+MAE | Fluid mechanics,MAE | Hydraulics,6,A8_kl__full
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A8_kl__full
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__full
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__full
+biochemistry | Cell biology,biochemistry | Immunology,5,A8_kl__full
+Medical | Anxiety,Medical | Addiction,5,A8_kl__full
+biochemistry | Genetics,biochemistry | Immunology,4,A8_kl__full
+CS | Machine learning,CS | Computer vision,4,A8_kl__full
+biochemistry | Genetics,biochemistry | Molecular biology,4,A8_kl__full
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__fusion25
+Psychology | Prosocial behavior,Psychology | Social cognition,7,A8_kl__fusion25
+MAE | Fluid mechanics,MAE | Hydraulics,6,A8_kl__fusion25
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A8_kl__fusion25
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__fusion25
+CS | Machine learning,CS | Computer vision,5,A8_kl__fusion25
+biochemistry | Cell biology,biochemistry | Molecular biology,5,A8_kl__fusion25
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__fusion25
+biochemistry | Molecular biology,biochemistry | Genetics,4,A8_kl__fusion25
+biochemistry | Genetics,biochemistry | Molecular biology,4,A8_kl__fusion25
+biochemistry | Molecular biology,biochemistry | Cell biology,7,A8_kl__fusion50
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A8_kl__fusion50
+Psychology | Prosocial behavior,Psychology | Social cognition,6,A8_kl__fusion50
+MAE | Fluid mechanics,MAE | Hydraulics,6,A8_kl__fusion50
+biochemistry | Genetics,biochemistry | Molecular biology,6,A8_kl__fusion50
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__fusion50
+biochemistry | Cell biology,biochemistry | Molecular biology,6,A8_kl__fusion50
+biochemistry | Molecular biology,biochemistry | Genetics,5,A8_kl__fusion50
+Psychology | Person perception,Psychology | Social cognition,5,A8_kl__fusion50
+biochemistry | Immunology,Medical | Allergies,5,A8_kl__fusion50
+MAE | Fluid mechanics,MAE | Hydraulics,7,A8_kl__fusion75
+biochemistry | Genetics,biochemistry | Molecular biology,6,A8_kl__fusion75
+biochemistry | Cell biology,biochemistry | Molecular biology,6,A8_kl__fusion75
+Psychology | Prosocial behavior,Psychology | Social cognition,6,A8_kl__fusion75
+biochemistry | Molecular biology,biochemistry | Cell biology,6,A8_kl__fusion75
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__fusion75
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__fusion75
+biochemistry | Molecular biology,biochemistry | Genetics,5,A8_kl__fusion75
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A8_kl__fusion75
+biochemistry | Immunology,Medical | Allergies,5,A8_kl__fusion75
+MAE | Fluid mechanics,MAE | Hydraulics,7,A8_kl__fusion_sel
+biochemistry | Genetics,biochemistry | Molecular biology,6,A8_kl__fusion_sel
+biochemistry | Cell biology,biochemistry | Molecular biology,6,A8_kl__fusion_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,6,A8_kl__fusion_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,6,A8_kl__fusion_sel
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__fusion_sel
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__fusion_sel
+biochemistry | Molecular biology,biochemistry | Genetics,5,A8_kl__fusion_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,5,A8_kl__fusion_sel
+biochemistry | Immunology,Medical | Allergies,5,A8_kl__fusion_sel
+Psychology | Prosocial behavior,Psychology | Social cognition,8,A8_kl__ts_sel
+MAE | Fluid mechanics,MAE | Hydraulics,6,A8_kl__ts_sel
+Psychology | Nonverbal communication,Psychology | Social cognition,6,A8_kl__ts_sel
+Psychology | Nonverbal communication,Psychology | Person perception,6,A8_kl__ts_sel
+Psychology | Prejudice,Psychology | Person perception,5,A8_kl__ts_sel
+Medical | Anxiety,Medical | Addiction,5,A8_kl__ts_sel
+biochemistry | Cell biology,biochemistry | Immunology,5,A8_kl__ts_sel
+MAE | Hydraulics,MAE | Machine design,4,A8_kl__ts_sel
+biochemistry | Cell biology,biochemistry | Molecular biology,4,A8_kl__ts_sel
+biochemistry | Molecular biology,biochemistry | Genetics,4,A8_kl__ts_sel
+biochemistry | Molecular biology,biochemistry | Cell biology,8,tfidf_two_stage
+MAE | Fluid mechanics,MAE | Hydraulics,8,tfidf_two_stage
+Psychology | Nonverbal communication,Psychology | Social cognition,7,tfidf_two_stage
+biochemistry | Molecular biology,biochemistry | Genetics,7,tfidf_two_stage
+Medical | Anxiety,Psychology | Social cognition,6,tfidf_two_stage
+biochemistry | Genetics,biochemistry | Molecular biology,6,tfidf_two_stage
+Medical | Anxiety,Medical | Addiction,6,tfidf_two_stage
+biochemistry | Cell biology,biochemistry | Immunology,5,tfidf_two_stage
+Psychology | Social cognition,Psychology | Prejudice,5,tfidf_two_stage
+biochemistry | Immunology,Medical | Allergies,5,tfidf_two_stage
+biochemistry | Molecular biology,biochemistry | Cell biology,9,tfidf_flat
+biochemistry | Genetics,biochemistry | Molecular biology,8,tfidf_flat
+Psychology | Nonverbal communication,Psychology | Social cognition,6,tfidf_flat
+Psychology | Social cognition,Psychology | Person perception,5,tfidf_flat
+Psychology | Prosocial behavior,Psychology | Social cognition,5,tfidf_flat
+biochemistry | Molecular biology,biochemistry | Genetics,5,tfidf_flat
+biochemistry | Genetics,biochemistry | Immunology,5,tfidf_flat
+MAE | Fluid mechanics,MAE | Hydraulics,5,tfidf_flat
+Psychology | Nonverbal communication,Psychology | Person perception,4,tfidf_flat
+CS | Machine learning,CS | Computer vision,4,tfidf_flat

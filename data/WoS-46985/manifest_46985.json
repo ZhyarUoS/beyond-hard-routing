@@ -1,0 +1,17 @@
+{
+  "dataset": "46985",
+  "sizes": {
+    "train": 30070,
+    "test": 9397,
+    "val": 7518
+  },
+  "n_failed": 0,
+  "extra": {},
+  "labels_sha256": "91a46629b7ce213d161f0c112999a3beebff6788b3143906f669a76a92b7f64a",
+  "versions": {
+    "python": "3.13.16",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1"
+  }
+}

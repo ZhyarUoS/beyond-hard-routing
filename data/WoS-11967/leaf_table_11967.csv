@@ -1,0 +1,35 @@
+leaf_id,YL1,YL2,domain_name,area_names,hiagm_leaf,n_docs,n_test,n_train,n_val
+0,0,0,CS,Computer vision (298),Computer vision,298,65,187,46
+1,0,1,CS,Machine learning (301),Machine learning,301,56,203,42
+2,0,2,CS,network security (300),network security,300,60,195,45
+3,0,3,CS,Cryptography (300),Cryptography,300,54,207,39
+4,0,4,CS,Operating systems (300),Operating systems,300,67,189,44
+5,1,0,ECE,Electricity (300),Electricity,300,66,180,54
+6,1,2,ECE,Electrical circuits (353),Electrical circuits,353,70,228,55
+7,1,3,ECE,Voltage law (53),Voltage law,53,9,31,13
+8,1,4,ECE,Digital control (426),Digital control,426,88,267,71
+9,2,0,Psychology,Prejudice (389),Prejudice,389,88,243,58
+10,2,1,Psychology,Social cognition (397),Social cognition,397,69,263,65
+11,2,2,Psychology,Person perception (391),Person perception,391,82,255,54
+12,2,3,Psychology,Nonverbal communication (394),Nonverbal communication,394,86,249,59
+13,2,4,Psychology,Prosocial behavior (388),Prosocial behavior,388,72,265,51
+14,3,0,MAE,computer-aided design (371),computer-aided design,371,95,221,55
+15,3,1,MAE,Hydraulics (402),Hydraulics,402,79,261,62
+16,3,2,MAE,Manufacturing engineering (346),Manufacturing engineering,346,78,214,54
+17,3,3,MAE,Machine design (420),Machine design,420,96,253,71
+18,3,4,MAE,Fluid mechanics (386),Fluid mechanics,386,91,222,73
+19,4,0,Civil,Ambient Intelligence (410),Ambient Intelligence,410,71,267,72
+20,4,1,Civil,Geotextile (419); Highway Network System (4),Geotextile,423,67,298,58
+21,4,2,Civil,Remote Sensing (384),Remote Sensing,384,67,253,64
+22,4,3,Civil,Rainwater Harvesting (441),Rainwater Harvesting,441,90,289,62
+23,4,4,Civil,Water Pollution (446); Bamboo as a Building Material (2); Underwater Windmill (1),Water Pollution,449,87,296,66
+24,5,0,Medical,Addiction (309),Addiction,309,59,202,48
+25,5,1,Medical,Allergies (357),Allergies,357,66,227,64
+26,5,2,Medical,Alzheimer's Disease (368),Alzheimer's Disease,368,76,233,59
+27,5,3,Medical,Ankylosing Spondylitis (321),Ankylosing Spondylitis,321,49,218,54
+28,5,4,Medical,Anxiety (262),Anxiety,262,58,149,55
+29,6,0,biochemistry,Molecular biology (351),Molecular biology,351,63,236,52
+30,6,1,biochemistry,Cell biology (331); DNA/RNA sequencing (9),Cell biology,340,65,223,52
+31,6,2,biochemistry,Human Metabolism (401),Human Metabolism,401,79,267,55
+32,6,3,biochemistry,Immunology (335),Immunology,335,75,199,61
+33,6,4,biochemistry,Genetics (301),Genetics,301,63,194,44

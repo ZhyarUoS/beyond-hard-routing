@@ -1,0 +1,33 @@
+{
+  "time": "2026-11-03 04:34:15",
+  "cfg": {
+    "max_len": 256,
+    "batch": 16,
+    "epochs": 25,
+    "patience": 7,
+    "warmup": 0.1,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "lr_grid": [
+      2e-05,
+      5e-06
+    ],
+    "tau_start": 0.95,
+    "tau_end": 0.8,
+    "w": 0.0,
+    "dropout": 0.1,
+    "alphas": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "fp16": true,
+    "focal_gamma": 2.0,
+    "kl_w": 0.0,
+    "kl_T": 1.0,
+    "enc": [
+      "sci",
+      "bio"
+    ]
+  }
+}

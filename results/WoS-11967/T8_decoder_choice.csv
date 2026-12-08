@@ -1,0 +1,10 @@
+variant,seed,alpha_s1,alpha_flat,alpha_s2,chosen_ts_sel,chosen_fusion_sel,chosen_all_sel,val_beam1,val_beam2,val_beam3,val_full,val_flat,val_fusion25,val_fusion50,val_fusion75
+A1_no_mutual,0,0.5,0.5,0.5,beam1,fusion50,fusion50,0.8876,0.8876,0.8876,0.8876,0.8844,0.8897,0.8903,0.8881
+A1_no_mutual,1,0.7,0.5,0.5,beam2,fusion75,fusion75,0.8844,0.8855,0.8855,0.8855,0.8913,0.8871,0.8892,0.8956
+A1_no_mutual,2,0.5,0.5,0.5,beam1,fusion75,fusion75,0.886,0.886,0.886,0.886,0.8913,0.8903,0.894,0.8945
+A8_kl,0,0.5,0.5,0.5,beam1,fusion75,fusion75,0.8908,0.8908,0.8908,0.8908,0.8918,0.8892,0.8929,0.8945
+A8_kl,1,0.7,0.5,0.5,beam1,fusion75,fusion75,0.8897,0.8887,0.8887,0.8887,0.8929,0.8934,0.8908,0.8961
+A8_kl,2,0.5,0.5,0.5,beam2,fusion75,fusion75,0.8871,0.8876,0.8876,0.8876,0.8908,0.8918,0.8972,0.8982
+A9_sci_sci_indep,0,0.7,0.5,0.5,beam1,fusion75,fusion75,0.8828,0.8823,0.8823,0.8823,0.8801,0.8828,0.8839,0.8855
+A9_sci_sci_indep,1,0.5,0.5,0.5,beam1,fusion75,fusion75,0.8748,0.8748,0.8748,0.8748,0.8871,0.8791,0.8855,0.8887
+A9_sci_sci_indep,2,0.5,0.5,0.5,beam1,fusion75,flat,0.8817,0.8817,0.8817,0.8817,0.8897,0.8844,0.8871,0.8897

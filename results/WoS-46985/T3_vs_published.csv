@@ -1,0 +1,762 @@
+system,published,metric,ours,published_value,diff_pp,test_sampling_se_pp,note
+A10_focal_indep__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.819,0.804,1.5,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.819,0.812,0.7,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__all_sel,HiAGM (micro),hiagm_micro_f1,0.8681,0.8582,0.99,0.35,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__all_sel,HiMatch (micro),hiagm_micro_f1,0.8681,0.862,0.61,0.35,HiAGM split
+A10_focal_indep__all_sel,HGCLR (micro),hiagm_micro_f1,0.8681,0.8711,-0.3,0.35,HiAGM split; bert-base-uncased
+A10_focal_indep__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.81,0.8028,0.72,0.4,Macro-F1
+A10_focal_indep__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.81,0.8053,0.47,0.4,Macro-F1
+A10_focal_indep__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.81,0.812,-0.2,0.4,Macro-F1
+A10_focal_indep__beam1,HDLTex (2017),hdltex_acc,0.7821,0.7658,1.63,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A10_focal_indep__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.8006,0.804,-0.34,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.8006,0.812,-1.14,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__beam1,HiAGM (micro),hiagm_micro_f1,0.8533,0.8582,-0.49,0.37,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__beam1,HiMatch (micro),hiagm_micro_f1,0.8533,0.862,-0.87,0.37,HiAGM split
+A10_focal_indep__beam1,HGCLR (micro),hiagm_micro_f1,0.8533,0.8711,-1.78,0.37,HiAGM split; bert-base-uncased
+A10_focal_indep__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.7917,0.8028,-1.11,0.42,Macro-F1
+A10_focal_indep__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.7917,0.8053,-1.36,0.42,Macro-F1
+A10_focal_indep__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.7917,0.812,-2.03,0.42,Macro-F1
+A10_focal_indep__beam2,HDLTex (2017),hdltex_acc,0.7841,0.7658,1.83,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A10_focal_indep__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8034,0.804,-0.06,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8034,0.812,-0.86,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__beam2,HiAGM (micro),hiagm_micro_f1,0.8558,0.8582,-0.24,0.36,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__beam2,HiMatch (micro),hiagm_micro_f1,0.8558,0.862,-0.62,0.36,HiAGM split
+A10_focal_indep__beam2,HGCLR (micro),hiagm_micro_f1,0.8558,0.8711,-1.53,0.36,HiAGM split; bert-base-uncased
+A10_focal_indep__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.7946,0.8028,-0.82,0.42,Macro-F1
+A10_focal_indep__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.7946,0.8053,-1.07,0.42,Macro-F1
+A10_focal_indep__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.7946,0.812,-1.74,0.42,Macro-F1
+A10_focal_indep__beam3,HDLTex (2017),hdltex_acc,0.7841,0.7658,1.83,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A10_focal_indep__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8034,0.804,-0.06,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8034,0.812,-0.86,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__beam3,HiAGM (micro),hiagm_micro_f1,0.8558,0.8582,-0.24,0.36,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__beam3,HiMatch (micro),hiagm_micro_f1,0.8558,0.862,-0.62,0.36,HiAGM split
+A10_focal_indep__beam3,HGCLR (micro),hiagm_micro_f1,0.8558,0.8711,-1.53,0.36,HiAGM split; bert-base-uncased
+A10_focal_indep__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.7946,0.8028,-0.82,0.42,Macro-F1
+A10_focal_indep__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.7946,0.8053,-1.07,0.42,Macro-F1
+A10_focal_indep__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.7946,0.812,-1.74,0.42,Macro-F1
+A10_focal_indep__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8132,0.804,0.92,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8132,0.812,0.12,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__flat,HiAGM (micro),hiagm_micro_f1,0.8638,0.8582,0.56,0.35,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__flat,HiMatch (micro),hiagm_micro_f1,0.8638,0.862,0.18,0.35,HiAGM split
+A10_focal_indep__flat,HGCLR (micro),hiagm_micro_f1,0.8638,0.8711,-0.73,0.35,HiAGM split; bert-base-uncased
+A10_focal_indep__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.8044,0.8028,0.16,0.41,Macro-F1
+A10_focal_indep__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.8044,0.8053,-0.09,0.41,Macro-F1
+A10_focal_indep__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.8044,0.812,-0.76,0.41,Macro-F1
+A10_focal_indep__full,HDLTex (2017),hdltex_acc,0.7841,0.7658,1.83,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A10_focal_indep__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8034,0.804,-0.06,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8034,0.812,-0.86,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__full,HiAGM (micro),hiagm_micro_f1,0.8558,0.8582,-0.24,0.36,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__full,HiMatch (micro),hiagm_micro_f1,0.8558,0.862,-0.62,0.36,HiAGM split
+A10_focal_indep__full,HGCLR (micro),hiagm_micro_f1,0.8558,0.8711,-1.53,0.36,HiAGM split; bert-base-uncased
+A10_focal_indep__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.7946,0.8028,-0.82,0.42,Macro-F1
+A10_focal_indep__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.7946,0.8053,-1.07,0.42,Macro-F1
+A10_focal_indep__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.7946,0.812,-1.74,0.42,Macro-F1
+A10_focal_indep__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8145,0.804,1.05,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8145,0.812,0.25,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__fusion25,HiAGM (micro),hiagm_micro_f1,0.8647,0.8582,0.65,0.35,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__fusion25,HiMatch (micro),hiagm_micro_f1,0.8647,0.862,0.27,0.35,HiAGM split
+A10_focal_indep__fusion25,HGCLR (micro),hiagm_micro_f1,0.8647,0.8711,-0.64,0.35,HiAGM split; bert-base-uncased
+A10_focal_indep__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.8051,0.8028,0.23,0.41,Macro-F1
+A10_focal_indep__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.8051,0.8053,-0.02,0.41,Macro-F1
+A10_focal_indep__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.8051,0.812,-0.69,0.41,Macro-F1
+A10_focal_indep__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.819,0.804,1.5,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.819,0.812,0.7,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__fusion50,HiAGM (micro),hiagm_micro_f1,0.8681,0.8582,0.99,0.35,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__fusion50,HiMatch (micro),hiagm_micro_f1,0.8681,0.862,0.61,0.35,HiAGM split
+A10_focal_indep__fusion50,HGCLR (micro),hiagm_micro_f1,0.8681,0.8711,-0.3,0.35,HiAGM split; bert-base-uncased
+A10_focal_indep__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.81,0.8028,0.72,0.4,Macro-F1
+A10_focal_indep__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.81,0.8053,0.47,0.4,Macro-F1
+A10_focal_indep__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.81,0.812,-0.2,0.4,Macro-F1
+A10_focal_indep__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8174,0.804,1.34,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8174,0.812,0.54,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__fusion75,HiAGM (micro),hiagm_micro_f1,0.8667,0.8582,0.85,0.35,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__fusion75,HiMatch (micro),hiagm_micro_f1,0.8667,0.862,0.47,0.35,HiAGM split
+A10_focal_indep__fusion75,HGCLR (micro),hiagm_micro_f1,0.8667,0.8711,-0.44,0.35,HiAGM split; bert-base-uncased
+A10_focal_indep__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.8086,0.8028,0.58,0.41,Macro-F1
+A10_focal_indep__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.8086,0.8053,0.33,0.41,Macro-F1
+A10_focal_indep__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.8086,0.812,-0.34,0.41,Macro-F1
+A10_focal_indep__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.819,0.804,1.5,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.819,0.812,0.7,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8681,0.8582,0.99,0.35,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8681,0.862,0.61,0.35,HiAGM split
+A10_focal_indep__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8681,0.8711,-0.3,0.35,HiAGM split; bert-base-uncased
+A10_focal_indep__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.81,0.8028,0.72,0.4,Macro-F1
+A10_focal_indep__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.81,0.8053,0.47,0.4,Macro-F1
+A10_focal_indep__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.81,0.812,-0.2,0.4,Macro-F1
+A10_focal_indep__ts_sel,HDLTex (2017),hdltex_acc,0.7841,0.7658,1.83,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A10_focal_indep__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8034,0.804,-0.06,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A10_focal_indep__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8034,0.812,-0.86,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A10_focal_indep__ts_sel,HiAGM (micro),hiagm_micro_f1,0.8558,0.8582,-0.24,0.36,HiAGM split; GloVe + bi-GRU
+A10_focal_indep__ts_sel,HiMatch (micro),hiagm_micro_f1,0.8558,0.862,-0.62,0.36,HiAGM split
+A10_focal_indep__ts_sel,HGCLR (micro),hiagm_micro_f1,0.8558,0.8711,-1.53,0.36,HiAGM split; bert-base-uncased
+A10_focal_indep__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7946,0.8028,-0.82,0.42,Macro-F1
+A10_focal_indep__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7946,0.8053,-1.07,0.42,Macro-F1
+A10_focal_indep__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7946,0.812,-1.74,0.42,Macro-F1
+A11_kl_focal__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8214,0.804,1.74,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8214,0.812,0.94,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__all_sel,HiAGM (micro),hiagm_micro_f1,0.8696,0.8582,1.14,0.35,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__all_sel,HiMatch (micro),hiagm_micro_f1,0.8696,0.862,0.76,0.35,HiAGM split
+A11_kl_focal__all_sel,HGCLR (micro),hiagm_micro_f1,0.8696,0.8711,-0.15,0.35,HiAGM split; bert-base-uncased
+A11_kl_focal__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8128,0.8028,1.0,0.4,Macro-F1
+A11_kl_focal__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8128,0.8053,0.75,0.4,Macro-F1
+A11_kl_focal__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8128,0.812,0.08,0.4,Macro-F1
+A11_kl_focal__beam1,HDLTex (2017),hdltex_acc,0.7847,0.7658,1.89,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A11_kl_focal__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.8034,0.804,-0.06,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.8034,0.812,-0.86,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__beam1,HiAGM (micro),hiagm_micro_f1,0.8553,0.8582,-0.29,0.36,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__beam1,HiMatch (micro),hiagm_micro_f1,0.8553,0.862,-0.67,0.36,HiAGM split
+A11_kl_focal__beam1,HGCLR (micro),hiagm_micro_f1,0.8553,0.8711,-1.58,0.36,HiAGM split; bert-base-uncased
+A11_kl_focal__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.7942,0.8028,-0.86,0.42,Macro-F1
+A11_kl_focal__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.7942,0.8053,-1.11,0.42,Macro-F1
+A11_kl_focal__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.7942,0.812,-1.78,0.42,Macro-F1
+A11_kl_focal__beam2,HDLTex (2017),hdltex_acc,0.7874,0.7658,2.16,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A11_kl_focal__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8083,0.804,0.43,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8083,0.812,-0.37,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__beam2,HiAGM (micro),hiagm_micro_f1,0.8593,0.8582,0.11,0.36,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__beam2,HiMatch (micro),hiagm_micro_f1,0.8593,0.862,-0.27,0.36,HiAGM split
+A11_kl_focal__beam2,HGCLR (micro),hiagm_micro_f1,0.8593,0.8711,-1.18,0.36,HiAGM split; bert-base-uncased
+A11_kl_focal__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.7991,0.8028,-0.37,0.41,Macro-F1
+A11_kl_focal__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.7991,0.8053,-0.62,0.41,Macro-F1
+A11_kl_focal__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.7991,0.812,-1.29,0.41,Macro-F1
+A11_kl_focal__beam3,HDLTex (2017),hdltex_acc,0.7874,0.7658,2.16,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A11_kl_focal__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8083,0.804,0.43,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8083,0.812,-0.37,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__beam3,HiAGM (micro),hiagm_micro_f1,0.8593,0.8582,0.11,0.36,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__beam3,HiMatch (micro),hiagm_micro_f1,0.8593,0.862,-0.27,0.36,HiAGM split
+A11_kl_focal__beam3,HGCLR (micro),hiagm_micro_f1,0.8593,0.8711,-1.18,0.36,HiAGM split; bert-base-uncased
+A11_kl_focal__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.7991,0.8028,-0.37,0.41,Macro-F1
+A11_kl_focal__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.7991,0.8053,-0.62,0.41,Macro-F1
+A11_kl_focal__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.7991,0.812,-1.29,0.41,Macro-F1
+A11_kl_focal__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8181,0.804,1.41,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8181,0.812,0.61,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__flat,HiAGM (micro),hiagm_micro_f1,0.8667,0.8582,0.85,0.35,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__flat,HiMatch (micro),hiagm_micro_f1,0.8667,0.862,0.47,0.35,HiAGM split
+A11_kl_focal__flat,HGCLR (micro),hiagm_micro_f1,0.8667,0.8711,-0.44,0.35,HiAGM split; bert-base-uncased
+A11_kl_focal__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.8101,0.8028,0.73,0.4,Macro-F1
+A11_kl_focal__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.8101,0.8053,0.48,0.4,Macro-F1
+A11_kl_focal__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.8101,0.812,-0.19,0.4,Macro-F1
+A11_kl_focal__full,HDLTex (2017),hdltex_acc,0.7874,0.7658,2.16,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A11_kl_focal__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8084,0.804,0.44,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8084,0.812,-0.36,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__full,HiAGM (micro),hiagm_micro_f1,0.8594,0.8582,0.12,0.36,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__full,HiMatch (micro),hiagm_micro_f1,0.8594,0.862,-0.26,0.36,HiAGM split
+A11_kl_focal__full,HGCLR (micro),hiagm_micro_f1,0.8594,0.8711,-1.17,0.36,HiAGM split; bert-base-uncased
+A11_kl_focal__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.7992,0.8028,-0.36,0.41,Macro-F1
+A11_kl_focal__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.7992,0.8053,-0.61,0.41,Macro-F1
+A11_kl_focal__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.7992,0.812,-1.28,0.41,Macro-F1
+A11_kl_focal__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8181,0.804,1.41,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8181,0.812,0.61,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__fusion25,HiAGM (micro),hiagm_micro_f1,0.8676,0.8582,0.94,0.35,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__fusion25,HiMatch (micro),hiagm_micro_f1,0.8676,0.862,0.56,0.35,HiAGM split
+A11_kl_focal__fusion25,HGCLR (micro),hiagm_micro_f1,0.8676,0.8711,-0.35,0.35,HiAGM split; bert-base-uncased
+A11_kl_focal__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.8086,0.8028,0.58,0.41,Macro-F1
+A11_kl_focal__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.8086,0.8053,0.33,0.41,Macro-F1
+A11_kl_focal__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.8086,0.812,-0.34,0.41,Macro-F1
+A11_kl_focal__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8214,0.804,1.74,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8214,0.812,0.94,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__fusion50,HiAGM (micro),hiagm_micro_f1,0.8696,0.8582,1.14,0.35,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__fusion50,HiMatch (micro),hiagm_micro_f1,0.8696,0.862,0.76,0.35,HiAGM split
+A11_kl_focal__fusion50,HGCLR (micro),hiagm_micro_f1,0.8696,0.8711,-0.15,0.35,HiAGM split; bert-base-uncased
+A11_kl_focal__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.8128,0.8028,1.0,0.4,Macro-F1
+A11_kl_focal__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.8128,0.8053,0.75,0.4,Macro-F1
+A11_kl_focal__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.8128,0.812,0.08,0.4,Macro-F1
+A11_kl_focal__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8208,0.804,1.68,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8208,0.812,0.88,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__fusion75,HiAGM (micro),hiagm_micro_f1,0.8687,0.8582,1.05,0.35,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__fusion75,HiMatch (micro),hiagm_micro_f1,0.8687,0.862,0.67,0.35,HiAGM split
+A11_kl_focal__fusion75,HGCLR (micro),hiagm_micro_f1,0.8687,0.8711,-0.24,0.35,HiAGM split; bert-base-uncased
+A11_kl_focal__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.8128,0.8028,1.0,0.4,Macro-F1
+A11_kl_focal__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.8128,0.8053,0.75,0.4,Macro-F1
+A11_kl_focal__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.8128,0.812,0.08,0.4,Macro-F1
+A11_kl_focal__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8214,0.804,1.74,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8214,0.812,0.94,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8696,0.8582,1.14,0.35,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8696,0.862,0.76,0.35,HiAGM split
+A11_kl_focal__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8696,0.8711,-0.15,0.35,HiAGM split; bert-base-uncased
+A11_kl_focal__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8128,0.8028,1.0,0.4,Macro-F1
+A11_kl_focal__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8128,0.8053,0.75,0.4,Macro-F1
+A11_kl_focal__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8128,0.812,0.08,0.4,Macro-F1
+A11_kl_focal__ts_sel,HDLTex (2017),hdltex_acc,0.7874,0.7658,2.16,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A11_kl_focal__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8083,0.804,0.43,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A11_kl_focal__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8083,0.812,-0.37,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A11_kl_focal__ts_sel,HiAGM (micro),hiagm_micro_f1,0.8594,0.8582,0.12,0.36,HiAGM split; GloVe + bi-GRU
+A11_kl_focal__ts_sel,HiMatch (micro),hiagm_micro_f1,0.8594,0.862,-0.26,0.36,HiAGM split
+A11_kl_focal__ts_sel,HGCLR (micro),hiagm_micro_f1,0.8594,0.8711,-1.17,0.36,HiAGM split; bert-base-uncased
+A11_kl_focal__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7991,0.8028,-0.37,0.41,Macro-F1
+A11_kl_focal__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7991,0.8053,-0.62,0.41,Macro-F1
+A11_kl_focal__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7991,0.812,-1.29,0.41,Macro-F1
+A1_no_mutual__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8161,0.804,1.21,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8161,0.812,0.41,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__all_sel,HiAGM (micro),hiagm_micro_f1,0.8658,0.8582,0.76,0.35,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__all_sel,HiMatch (micro),hiagm_micro_f1,0.8658,0.862,0.38,0.35,HiAGM split
+A1_no_mutual__all_sel,HGCLR (micro),hiagm_micro_f1,0.8658,0.8711,-0.53,0.35,HiAGM split; bert-base-uncased
+A1_no_mutual__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8067,0.8028,0.39,0.41,Macro-F1
+A1_no_mutual__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8067,0.8053,0.14,0.41,Macro-F1
+A1_no_mutual__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8067,0.812,-0.53,0.41,Macro-F1
+A1_no_mutual__beam1,HDLTex (2017),hdltex_acc,0.7801,0.7658,1.43,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.7994,0.804,-0.46,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.7994,0.812,-1.26,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__beam1,HiAGM (micro),hiagm_micro_f1,0.8521,0.8582,-0.61,0.37,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__beam1,HiMatch (micro),hiagm_micro_f1,0.8521,0.862,-0.99,0.37,HiAGM split
+A1_no_mutual__beam1,HGCLR (micro),hiagm_micro_f1,0.8521,0.8711,-1.9,0.37,HiAGM split; bert-base-uncased
+A1_no_mutual__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.7904,0.8028,-1.24,0.42,Macro-F1
+A1_no_mutual__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.7904,0.8053,-1.49,0.42,Macro-F1
+A1_no_mutual__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.7904,0.812,-2.16,0.42,Macro-F1
+A1_no_mutual__beam2,HDLTex (2017),hdltex_acc,0.7806,0.7658,1.48,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8001,0.804,-0.39,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8001,0.812,-1.19,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__beam2,HiAGM (micro),hiagm_micro_f1,0.8528,0.8582,-0.54,0.37,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__beam2,HiMatch (micro),hiagm_micro_f1,0.8528,0.862,-0.92,0.37,HiAGM split
+A1_no_mutual__beam2,HGCLR (micro),hiagm_micro_f1,0.8528,0.8711,-1.83,0.37,HiAGM split; bert-base-uncased
+A1_no_mutual__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.7912,0.8028,-1.16,0.42,Macro-F1
+A1_no_mutual__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.7912,0.8053,-1.41,0.42,Macro-F1
+A1_no_mutual__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.7912,0.812,-2.08,0.42,Macro-F1
+A1_no_mutual__beam3,HDLTex (2017),hdltex_acc,0.7807,0.7658,1.49,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8002,0.804,-0.38,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8002,0.812,-1.18,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__beam3,HiAGM (micro),hiagm_micro_f1,0.8529,0.8582,-0.53,0.37,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__beam3,HiMatch (micro),hiagm_micro_f1,0.8529,0.862,-0.91,0.37,HiAGM split
+A1_no_mutual__beam3,HGCLR (micro),hiagm_micro_f1,0.8529,0.8711,-1.82,0.37,HiAGM split; bert-base-uncased
+A1_no_mutual__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.7912,0.8028,-1.16,0.42,Macro-F1
+A1_no_mutual__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.7912,0.8053,-1.41,0.42,Macro-F1
+A1_no_mutual__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.7912,0.812,-2.08,0.42,Macro-F1
+A1_no_mutual__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8121,0.804,0.81,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8121,0.812,0.01,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__flat,HiAGM (micro),hiagm_micro_f1,0.8621,0.8582,0.39,0.36,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__flat,HiMatch (micro),hiagm_micro_f1,0.8621,0.862,0.01,0.36,HiAGM split
+A1_no_mutual__flat,HGCLR (micro),hiagm_micro_f1,0.8621,0.8711,-0.9,0.36,HiAGM split; bert-base-uncased
+A1_no_mutual__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.8028,0.8028,-0.0,0.41,Macro-F1
+A1_no_mutual__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.8028,0.8053,-0.25,0.41,Macro-F1
+A1_no_mutual__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.8028,0.812,-0.92,0.41,Macro-F1
+A1_no_mutual__full,HDLTex (2017),hdltex_acc,0.7807,0.7658,1.49,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8002,0.804,-0.38,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8002,0.812,-1.18,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__full,HiAGM (micro),hiagm_micro_f1,0.8529,0.8582,-0.53,0.37,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__full,HiMatch (micro),hiagm_micro_f1,0.8529,0.862,-0.91,0.37,HiAGM split
+A1_no_mutual__full,HGCLR (micro),hiagm_micro_f1,0.8529,0.8711,-1.82,0.37,HiAGM split; bert-base-uncased
+A1_no_mutual__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.7912,0.8028,-1.16,0.42,Macro-F1
+A1_no_mutual__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.7912,0.8053,-1.41,0.42,Macro-F1
+A1_no_mutual__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.7912,0.812,-2.08,0.42,Macro-F1
+A1_no_mutual__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8114,0.804,0.74,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8114,0.812,-0.06,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion25,HiAGM (micro),hiagm_micro_f1,0.862,0.8582,0.38,0.36,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__fusion25,HiMatch (micro),hiagm_micro_f1,0.862,0.862,0.0,0.36,HiAGM split
+A1_no_mutual__fusion25,HGCLR (micro),hiagm_micro_f1,0.862,0.8711,-0.91,0.36,HiAGM split; bert-base-uncased
+A1_no_mutual__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.8017,0.8028,-0.11,0.41,Macro-F1
+A1_no_mutual__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.8017,0.8053,-0.36,0.41,Macro-F1
+A1_no_mutual__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.8017,0.812,-1.03,0.41,Macro-F1
+A1_no_mutual__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8161,0.804,1.21,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8161,0.812,0.41,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion50,HiAGM (micro),hiagm_micro_f1,0.8656,0.8582,0.74,0.35,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__fusion50,HiMatch (micro),hiagm_micro_f1,0.8656,0.862,0.36,0.35,HiAGM split
+A1_no_mutual__fusion50,HGCLR (micro),hiagm_micro_f1,0.8656,0.8711,-0.55,0.35,HiAGM split; bert-base-uncased
+A1_no_mutual__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.8064,0.8028,0.36,0.41,Macro-F1
+A1_no_mutual__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.8064,0.8053,0.11,0.41,Macro-F1
+A1_no_mutual__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.8064,0.812,-0.56,0.41,Macro-F1
+A1_no_mutual__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8147,0.804,1.07,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8147,0.812,0.27,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion75,HiAGM (micro),hiagm_micro_f1,0.8646,0.8582,0.64,0.35,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__fusion75,HiMatch (micro),hiagm_micro_f1,0.8646,0.862,0.26,0.35,HiAGM split
+A1_no_mutual__fusion75,HGCLR (micro),hiagm_micro_f1,0.8646,0.8711,-0.65,0.35,HiAGM split; bert-base-uncased
+A1_no_mutual__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.8054,0.8028,0.26,0.41,Macro-F1
+A1_no_mutual__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.8054,0.8053,0.01,0.41,Macro-F1
+A1_no_mutual__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.8054,0.812,-0.66,0.41,Macro-F1
+A1_no_mutual__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8161,0.804,1.21,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8161,0.812,0.41,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8658,0.8582,0.76,0.35,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8658,0.862,0.38,0.35,HiAGM split
+A1_no_mutual__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8658,0.8711,-0.53,0.35,HiAGM split; bert-base-uncased
+A1_no_mutual__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8067,0.8028,0.39,0.41,Macro-F1
+A1_no_mutual__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8067,0.8053,0.14,0.41,Macro-F1
+A1_no_mutual__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8067,0.812,-0.53,0.41,Macro-F1
+A1_no_mutual__ts_sel,HDLTex (2017),hdltex_acc,0.7806,0.7658,1.48,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A1_no_mutual__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8001,0.804,-0.39,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A1_no_mutual__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8001,0.812,-1.19,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A1_no_mutual__ts_sel,HiAGM (micro),hiagm_micro_f1,0.8528,0.8582,-0.54,0.37,HiAGM split; GloVe + bi-GRU
+A1_no_mutual__ts_sel,HiMatch (micro),hiagm_micro_f1,0.8528,0.862,-0.92,0.37,HiAGM split
+A1_no_mutual__ts_sel,HGCLR (micro),hiagm_micro_f1,0.8528,0.8711,-1.83,0.37,HiAGM split; bert-base-uncased
+A1_no_mutual__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7912,0.8028,-1.16,0.42,Macro-F1
+A1_no_mutual__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7912,0.8053,-1.41,0.42,Macro-F1
+A1_no_mutual__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7912,0.812,-2.08,0.42,Macro-F1
+A2_sci_only__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8081,0.804,0.41,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8081,0.812,-0.39,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__all_sel,HiAGM (micro),hiagm_micro_f1,0.8606,0.8582,0.24,0.36,HiAGM split; GloVe + bi-GRU
+A2_sci_only__all_sel,HiMatch (micro),hiagm_micro_f1,0.8606,0.862,-0.14,0.36,HiAGM split
+A2_sci_only__all_sel,HGCLR (micro),hiagm_micro_f1,0.8606,0.8711,-1.05,0.36,HiAGM split; bert-base-uncased
+A2_sci_only__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7989,0.8028,-0.39,0.41,Macro-F1
+A2_sci_only__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7989,0.8053,-0.64,0.41,Macro-F1
+A2_sci_only__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7989,0.812,-1.31,0.41,Macro-F1
+A2_sci_only__beam1,HDLTex (2017),hdltex_acc,0.7701,0.7658,0.43,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A2_sci_only__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.7902,0.804,-1.38,0.42,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.7902,0.812,-2.18,0.42,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__beam1,HiAGM (micro),hiagm_micro_f1,0.8451,0.8582,-1.31,0.37,HiAGM split; GloVe + bi-GRU
+A2_sci_only__beam1,HiMatch (micro),hiagm_micro_f1,0.8451,0.862,-1.69,0.37,HiAGM split
+A2_sci_only__beam1,HGCLR (micro),hiagm_micro_f1,0.8451,0.8711,-2.6,0.37,HiAGM split; bert-base-uncased
+A2_sci_only__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.7803,0.8028,-2.25,0.43,Macro-F1
+A2_sci_only__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.7803,0.8053,-2.5,0.43,Macro-F1
+A2_sci_only__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.7803,0.812,-3.17,0.43,Macro-F1
+A2_sci_only__beam2,HDLTex (2017),hdltex_acc,0.7702,0.7658,0.44,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A2_sci_only__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.7905,0.804,-1.35,0.42,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.7905,0.812,-2.15,0.42,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__beam2,HiAGM (micro),hiagm_micro_f1,0.8453,0.8582,-1.29,0.37,HiAGM split; GloVe + bi-GRU
+A2_sci_only__beam2,HiMatch (micro),hiagm_micro_f1,0.8453,0.862,-1.67,0.37,HiAGM split
+A2_sci_only__beam2,HGCLR (micro),hiagm_micro_f1,0.8453,0.8711,-2.58,0.37,HiAGM split; bert-base-uncased
+A2_sci_only__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.7808,0.8028,-2.2,0.43,Macro-F1
+A2_sci_only__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.7808,0.8053,-2.45,0.43,Macro-F1
+A2_sci_only__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.7808,0.812,-3.12,0.43,Macro-F1
+A2_sci_only__beam3,HDLTex (2017),hdltex_acc,0.7702,0.7658,0.44,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A2_sci_only__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.7905,0.804,-1.35,0.42,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.7905,0.812,-2.15,0.42,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__beam3,HiAGM (micro),hiagm_micro_f1,0.8453,0.8582,-1.29,0.37,HiAGM split; GloVe + bi-GRU
+A2_sci_only__beam3,HiMatch (micro),hiagm_micro_f1,0.8453,0.862,-1.67,0.37,HiAGM split
+A2_sci_only__beam3,HGCLR (micro),hiagm_micro_f1,0.8453,0.8711,-2.58,0.37,HiAGM split; bert-base-uncased
+A2_sci_only__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.7808,0.8028,-2.2,0.43,Macro-F1
+A2_sci_only__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.7808,0.8053,-2.45,0.43,Macro-F1
+A2_sci_only__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.7808,0.812,-3.12,0.43,Macro-F1
+A2_sci_only__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8023,0.804,-0.17,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8023,0.812,-0.97,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__flat,HiAGM (micro),hiagm_micro_f1,0.8555,0.8582,-0.27,0.36,HiAGM split; GloVe + bi-GRU
+A2_sci_only__flat,HiMatch (micro),hiagm_micro_f1,0.8555,0.862,-0.65,0.36,HiAGM split
+A2_sci_only__flat,HGCLR (micro),hiagm_micro_f1,0.8555,0.8711,-1.56,0.36,HiAGM split; bert-base-uncased
+A2_sci_only__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.7936,0.8028,-0.92,0.42,Macro-F1
+A2_sci_only__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.7936,0.8053,-1.17,0.42,Macro-F1
+A2_sci_only__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.7936,0.812,-1.84,0.42,Macro-F1
+A2_sci_only__full,HDLTex (2017),hdltex_acc,0.7702,0.7658,0.44,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A2_sci_only__full,"Mutual Learning paper, hierarchical",leaf_acc,0.7905,0.804,-1.35,0.42,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__full,"Mutual Learning paper, flat leaf",leaf_acc,0.7905,0.812,-2.15,0.42,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__full,HiAGM (micro),hiagm_micro_f1,0.8453,0.8582,-1.29,0.37,HiAGM split; GloVe + bi-GRU
+A2_sci_only__full,HiMatch (micro),hiagm_micro_f1,0.8453,0.862,-1.67,0.37,HiAGM split
+A2_sci_only__full,HGCLR (micro),hiagm_micro_f1,0.8453,0.8711,-2.58,0.37,HiAGM split; bert-base-uncased
+A2_sci_only__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.7808,0.8028,-2.2,0.43,Macro-F1
+A2_sci_only__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.7808,0.8053,-2.45,0.43,Macro-F1
+A2_sci_only__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.7808,0.812,-3.12,0.43,Macro-F1
+A2_sci_only__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8,0.804,-0.4,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8,0.812,-1.2,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__fusion25,HiAGM (micro),hiagm_micro_f1,0.8525,0.8582,-0.57,0.37,HiAGM split; GloVe + bi-GRU
+A2_sci_only__fusion25,HiMatch (micro),hiagm_micro_f1,0.8525,0.862,-0.95,0.37,HiAGM split
+A2_sci_only__fusion25,HGCLR (micro),hiagm_micro_f1,0.8525,0.8711,-1.86,0.37,HiAGM split; bert-base-uncased
+A2_sci_only__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.7907,0.8028,-1.21,0.42,Macro-F1
+A2_sci_only__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.7907,0.8053,-1.46,0.42,Macro-F1
+A2_sci_only__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.7907,0.812,-2.13,0.42,Macro-F1
+A2_sci_only__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8071,0.804,0.31,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8071,0.812,-0.49,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__fusion50,HiAGM (micro),hiagm_micro_f1,0.8591,0.8582,0.09,0.36,HiAGM split; GloVe + bi-GRU
+A2_sci_only__fusion50,HiMatch (micro),hiagm_micro_f1,0.8591,0.862,-0.29,0.36,HiAGM split
+A2_sci_only__fusion50,HGCLR (micro),hiagm_micro_f1,0.8591,0.8711,-1.2,0.36,HiAGM split; bert-base-uncased
+A2_sci_only__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.7981,0.8028,-0.47,0.41,Macro-F1
+A2_sci_only__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.7981,0.8053,-0.72,0.41,Macro-F1
+A2_sci_only__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.7981,0.812,-1.39,0.41,Macro-F1
+A2_sci_only__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8068,0.804,0.28,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8068,0.812,-0.52,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__fusion75,HiAGM (micro),hiagm_micro_f1,0.8596,0.8582,0.14,0.36,HiAGM split; GloVe + bi-GRU
+A2_sci_only__fusion75,HiMatch (micro),hiagm_micro_f1,0.8596,0.862,-0.24,0.36,HiAGM split
+A2_sci_only__fusion75,HGCLR (micro),hiagm_micro_f1,0.8596,0.8711,-1.15,0.36,HiAGM split; bert-base-uncased
+A2_sci_only__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.7979,0.8028,-0.49,0.41,Macro-F1
+A2_sci_only__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.7979,0.8053,-0.74,0.41,Macro-F1
+A2_sci_only__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.7979,0.812,-1.41,0.41,Macro-F1
+A2_sci_only__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8081,0.804,0.41,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8081,0.812,-0.39,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8606,0.8582,0.24,0.36,HiAGM split; GloVe + bi-GRU
+A2_sci_only__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8606,0.862,-0.14,0.36,HiAGM split
+A2_sci_only__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8606,0.8711,-1.05,0.36,HiAGM split; bert-base-uncased
+A2_sci_only__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7989,0.8028,-0.39,0.41,Macro-F1
+A2_sci_only__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7989,0.8053,-0.64,0.41,Macro-F1
+A2_sci_only__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7989,0.812,-1.31,0.41,Macro-F1
+A2_sci_only__ts_sel,HDLTex (2017),hdltex_acc,0.7701,0.7658,0.43,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A2_sci_only__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.7905,0.804,-1.35,0.42,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A2_sci_only__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.7905,0.812,-2.15,0.42,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A2_sci_only__ts_sel,HiAGM (micro),hiagm_micro_f1,0.8453,0.8582,-1.29,0.37,HiAGM split; GloVe + bi-GRU
+A2_sci_only__ts_sel,HiMatch (micro),hiagm_micro_f1,0.8453,0.862,-1.67,0.37,HiAGM split
+A2_sci_only__ts_sel,HGCLR (micro),hiagm_micro_f1,0.8453,0.8711,-2.58,0.37,HiAGM split; bert-base-uncased
+A2_sci_only__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7808,0.8028,-2.2,0.43,Macro-F1
+A2_sci_only__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7808,0.8053,-2.45,0.43,Macro-F1
+A2_sci_only__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7808,0.812,-3.12,0.43,Macro-F1
+A7_focal__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8155,0.804,1.15,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8155,0.812,0.35,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__all_sel,HiAGM (micro),hiagm_micro_f1,0.8653,0.8582,0.71,0.35,HiAGM split; GloVe + bi-GRU
+A7_focal__all_sel,HiMatch (micro),hiagm_micro_f1,0.8653,0.862,0.33,0.35,HiAGM split
+A7_focal__all_sel,HGCLR (micro),hiagm_micro_f1,0.8653,0.8711,-0.58,0.35,HiAGM split; bert-base-uncased
+A7_focal__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8062,0.8028,0.34,0.41,Macro-F1
+A7_focal__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8062,0.8053,0.09,0.41,Macro-F1
+A7_focal__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8062,0.812,-0.58,0.41,Macro-F1
+A7_focal__beam1,HDLTex (2017),hdltex_acc,0.7784,0.7658,1.26,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A7_focal__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.7976,0.804,-0.64,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.7976,0.812,-1.44,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__beam1,HiAGM (micro),hiagm_micro_f1,0.8509,0.8582,-0.73,0.37,HiAGM split; GloVe + bi-GRU
+A7_focal__beam1,HiMatch (micro),hiagm_micro_f1,0.8509,0.862,-1.11,0.37,HiAGM split
+A7_focal__beam1,HGCLR (micro),hiagm_micro_f1,0.8509,0.8711,-2.02,0.37,HiAGM split; bert-base-uncased
+A7_focal__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.7886,0.8028,-1.42,0.42,Macro-F1
+A7_focal__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.7886,0.8053,-1.67,0.42,Macro-F1
+A7_focal__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.7886,0.812,-2.34,0.42,Macro-F1
+A7_focal__beam2,HDLTex (2017),hdltex_acc,0.7808,0.7658,1.5,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A7_focal__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8009,0.804,-0.31,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8009,0.812,-1.11,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__beam2,HiAGM (micro),hiagm_micro_f1,0.854,0.8582,-0.42,0.36,HiAGM split; GloVe + bi-GRU
+A7_focal__beam2,HiMatch (micro),hiagm_micro_f1,0.854,0.862,-0.8,0.36,HiAGM split
+A7_focal__beam2,HGCLR (micro),hiagm_micro_f1,0.854,0.8711,-1.71,0.36,HiAGM split; bert-base-uncased
+A7_focal__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.7922,0.8028,-1.06,0.42,Macro-F1
+A7_focal__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.7922,0.8053,-1.31,0.42,Macro-F1
+A7_focal__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.7922,0.812,-1.98,0.42,Macro-F1
+A7_focal__beam3,HDLTex (2017),hdltex_acc,0.7809,0.7658,1.51,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A7_focal__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.801,0.804,-0.3,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.801,0.812,-1.1,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__beam3,HiAGM (micro),hiagm_micro_f1,0.854,0.8582,-0.42,0.36,HiAGM split; GloVe + bi-GRU
+A7_focal__beam3,HiMatch (micro),hiagm_micro_f1,0.854,0.862,-0.8,0.36,HiAGM split
+A7_focal__beam3,HGCLR (micro),hiagm_micro_f1,0.854,0.8711,-1.71,0.36,HiAGM split; bert-base-uncased
+A7_focal__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.7923,0.8028,-1.05,0.42,Macro-F1
+A7_focal__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.7923,0.8053,-1.3,0.42,Macro-F1
+A7_focal__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.7923,0.812,-1.97,0.42,Macro-F1
+A7_focal__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8107,0.804,0.67,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8107,0.812,-0.13,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__flat,HiAGM (micro),hiagm_micro_f1,0.8618,0.8582,0.36,0.36,HiAGM split; GloVe + bi-GRU
+A7_focal__flat,HiMatch (micro),hiagm_micro_f1,0.8618,0.862,-0.02,0.36,HiAGM split
+A7_focal__flat,HGCLR (micro),hiagm_micro_f1,0.8618,0.8711,-0.93,0.36,HiAGM split; bert-base-uncased
+A7_focal__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.8016,0.8028,-0.12,0.41,Macro-F1
+A7_focal__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.8016,0.8053,-0.37,0.41,Macro-F1
+A7_focal__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.8016,0.812,-1.04,0.41,Macro-F1
+A7_focal__full,HDLTex (2017),hdltex_acc,0.7809,0.7658,1.51,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A7_focal__full,"Mutual Learning paper, hierarchical",leaf_acc,0.801,0.804,-0.3,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__full,"Mutual Learning paper, flat leaf",leaf_acc,0.801,0.812,-1.1,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__full,HiAGM (micro),hiagm_micro_f1,0.854,0.8582,-0.42,0.36,HiAGM split; GloVe + bi-GRU
+A7_focal__full,HiMatch (micro),hiagm_micro_f1,0.854,0.862,-0.8,0.36,HiAGM split
+A7_focal__full,HGCLR (micro),hiagm_micro_f1,0.854,0.8711,-1.71,0.36,HiAGM split; bert-base-uncased
+A7_focal__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.7923,0.8028,-1.05,0.42,Macro-F1
+A7_focal__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.7923,0.8053,-1.3,0.42,Macro-F1
+A7_focal__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.7923,0.812,-1.97,0.42,Macro-F1
+A7_focal__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8119,0.804,0.79,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8119,0.812,-0.01,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__fusion25,HiAGM (micro),hiagm_micro_f1,0.863,0.8582,0.48,0.35,HiAGM split; GloVe + bi-GRU
+A7_focal__fusion25,HiMatch (micro),hiagm_micro_f1,0.863,0.862,0.1,0.35,HiAGM split
+A7_focal__fusion25,HGCLR (micro),hiagm_micro_f1,0.863,0.8711,-0.81,0.35,HiAGM split; bert-base-uncased
+A7_focal__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.8029,0.8028,0.01,0.41,Macro-F1
+A7_focal__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.8029,0.8053,-0.24,0.41,Macro-F1
+A7_focal__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.8029,0.812,-0.91,0.41,Macro-F1
+A7_focal__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8155,0.804,1.15,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8155,0.812,0.35,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__fusion50,HiAGM (micro),hiagm_micro_f1,0.8653,0.8582,0.71,0.35,HiAGM split; GloVe + bi-GRU
+A7_focal__fusion50,HiMatch (micro),hiagm_micro_f1,0.8653,0.862,0.33,0.35,HiAGM split
+A7_focal__fusion50,HGCLR (micro),hiagm_micro_f1,0.8653,0.8711,-0.58,0.35,HiAGM split; bert-base-uncased
+A7_focal__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.8062,0.8028,0.34,0.41,Macro-F1
+A7_focal__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.8062,0.8053,0.09,0.41,Macro-F1
+A7_focal__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.8062,0.812,-0.58,0.41,Macro-F1
+A7_focal__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8142,0.804,1.02,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8142,0.812,0.22,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__fusion75,HiAGM (micro),hiagm_micro_f1,0.8647,0.8582,0.65,0.35,HiAGM split; GloVe + bi-GRU
+A7_focal__fusion75,HiMatch (micro),hiagm_micro_f1,0.8647,0.862,0.27,0.35,HiAGM split
+A7_focal__fusion75,HGCLR (micro),hiagm_micro_f1,0.8647,0.8711,-0.64,0.35,HiAGM split; bert-base-uncased
+A7_focal__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.805,0.8028,0.22,0.41,Macro-F1
+A7_focal__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.805,0.8053,-0.03,0.41,Macro-F1
+A7_focal__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.805,0.812,-0.7,0.41,Macro-F1
+A7_focal__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8155,0.804,1.15,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8155,0.812,0.35,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8653,0.8582,0.71,0.35,HiAGM split; GloVe + bi-GRU
+A7_focal__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8653,0.862,0.33,0.35,HiAGM split
+A7_focal__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8653,0.8711,-0.58,0.35,HiAGM split; bert-base-uncased
+A7_focal__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8062,0.8028,0.34,0.41,Macro-F1
+A7_focal__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8062,0.8053,0.09,0.41,Macro-F1
+A7_focal__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8062,0.812,-0.58,0.41,Macro-F1
+A7_focal__ts_sel,HDLTex (2017),hdltex_acc,0.7808,0.7658,1.5,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+A7_focal__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8009,0.804,-0.31,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A7_focal__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8009,0.812,-1.11,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A7_focal__ts_sel,HiAGM (micro),hiagm_micro_f1,0.854,0.8582,-0.42,0.36,HiAGM split; GloVe + bi-GRU
+A7_focal__ts_sel,HiMatch (micro),hiagm_micro_f1,0.854,0.862,-0.8,0.36,HiAGM split
+A7_focal__ts_sel,HGCLR (micro),hiagm_micro_f1,0.854,0.8711,-1.71,0.36,HiAGM split; bert-base-uncased
+A7_focal__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7922,0.8028,-1.06,0.42,Macro-F1
+A7_focal__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7922,0.8053,-1.31,0.42,Macro-F1
+A7_focal__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7922,0.812,-1.98,0.42,Macro-F1
+A8_kl__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8186,0.804,1.46,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8186,0.812,0.66,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__all_sel,HiAGM (micro),hiagm_micro_f1,0.8679,0.8582,0.97,0.35,HiAGM split; GloVe + bi-GRU
+A8_kl__all_sel,HiMatch (micro),hiagm_micro_f1,0.8679,0.862,0.59,0.35,HiAGM split
+A8_kl__all_sel,HGCLR (micro),hiagm_micro_f1,0.8679,0.8711,-0.32,0.35,HiAGM split; bert-base-uncased
+A8_kl__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8099,0.8028,0.71,0.4,Macro-F1
+A8_kl__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8099,0.8053,0.46,0.4,Macro-F1
+A8_kl__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8099,0.812,-0.21,0.4,Macro-F1
+A8_kl__beam1,HDLTex (2017),hdltex_acc,0.7838,0.7658,1.8,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.8012,0.804,-0.28,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.8012,0.812,-1.08,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__beam1,HiAGM (micro),hiagm_micro_f1,0.8541,0.8582,-0.41,0.36,HiAGM split; GloVe + bi-GRU
+A8_kl__beam1,HiMatch (micro),hiagm_micro_f1,0.8541,0.862,-0.79,0.36,HiAGM split
+A8_kl__beam1,HGCLR (micro),hiagm_micro_f1,0.8541,0.8711,-1.7,0.36,HiAGM split; bert-base-uncased
+A8_kl__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.7918,0.8028,-1.1,0.42,Macro-F1
+A8_kl__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.7918,0.8053,-1.35,0.42,Macro-F1
+A8_kl__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.7918,0.812,-2.02,0.42,Macro-F1
+A8_kl__beam2,HDLTex (2017),hdltex_acc,0.7847,0.7658,1.89,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8035,0.804,-0.05,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8035,0.812,-0.85,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__beam2,HiAGM (micro),hiagm_micro_f1,0.8557,0.8582,-0.25,0.36,HiAGM split; GloVe + bi-GRU
+A8_kl__beam2,HiMatch (micro),hiagm_micro_f1,0.8557,0.862,-0.63,0.36,HiAGM split
+A8_kl__beam2,HGCLR (micro),hiagm_micro_f1,0.8557,0.8711,-1.54,0.36,HiAGM split; bert-base-uncased
+A8_kl__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.7941,0.8028,-0.87,0.42,Macro-F1
+A8_kl__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.7941,0.8053,-1.12,0.42,Macro-F1
+A8_kl__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.7941,0.812,-1.79,0.42,Macro-F1
+A8_kl__beam3,HDLTex (2017),hdltex_acc,0.7846,0.7658,1.88,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8036,0.804,-0.04,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8036,0.812,-0.84,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__beam3,HiAGM (micro),hiagm_micro_f1,0.8557,0.8582,-0.25,0.36,HiAGM split; GloVe + bi-GRU
+A8_kl__beam3,HiMatch (micro),hiagm_micro_f1,0.8557,0.862,-0.63,0.36,HiAGM split
+A8_kl__beam3,HGCLR (micro),hiagm_micro_f1,0.8557,0.8711,-1.54,0.36,HiAGM split; bert-base-uncased
+A8_kl__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.7942,0.8028,-0.86,0.42,Macro-F1
+A8_kl__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.7942,0.8053,-1.11,0.42,Macro-F1
+A8_kl__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.7942,0.812,-1.78,0.42,Macro-F1
+A8_kl__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.816,0.804,1.2,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.816,0.812,0.4,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__flat,HiAGM (micro),hiagm_micro_f1,0.8656,0.8582,0.74,0.35,HiAGM split; GloVe + bi-GRU
+A8_kl__flat,HiMatch (micro),hiagm_micro_f1,0.8656,0.862,0.36,0.35,HiAGM split
+A8_kl__flat,HGCLR (micro),hiagm_micro_f1,0.8656,0.8711,-0.55,0.35,HiAGM split; bert-base-uncased
+A8_kl__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.8078,0.8028,0.5,0.41,Macro-F1
+A8_kl__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.8078,0.8053,0.25,0.41,Macro-F1
+A8_kl__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.8078,0.812,-0.42,0.41,Macro-F1
+A8_kl__full,HDLTex (2017),hdltex_acc,0.7846,0.7658,1.88,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8036,0.804,-0.04,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8036,0.812,-0.84,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__full,HiAGM (micro),hiagm_micro_f1,0.8557,0.8582,-0.25,0.36,HiAGM split; GloVe + bi-GRU
+A8_kl__full,HiMatch (micro),hiagm_micro_f1,0.8557,0.862,-0.63,0.36,HiAGM split
+A8_kl__full,HGCLR (micro),hiagm_micro_f1,0.8557,0.8711,-1.54,0.36,HiAGM split; bert-base-uncased
+A8_kl__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.7942,0.8028,-0.86,0.42,Macro-F1
+A8_kl__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.7942,0.8053,-1.11,0.42,Macro-F1
+A8_kl__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.7942,0.812,-1.78,0.42,Macro-F1
+A8_kl__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8164,0.804,1.24,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8164,0.812,0.44,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion25,HiAGM (micro),hiagm_micro_f1,0.8664,0.8582,0.82,0.35,HiAGM split; GloVe + bi-GRU
+A8_kl__fusion25,HiMatch (micro),hiagm_micro_f1,0.8664,0.862,0.44,0.35,HiAGM split
+A8_kl__fusion25,HGCLR (micro),hiagm_micro_f1,0.8664,0.8711,-0.47,0.35,HiAGM split; bert-base-uncased
+A8_kl__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.807,0.8028,0.42,0.41,Macro-F1
+A8_kl__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.807,0.8053,0.17,0.41,Macro-F1
+A8_kl__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.807,0.812,-0.5,0.41,Macro-F1
+A8_kl__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8186,0.804,1.46,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8186,0.812,0.66,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion50,HiAGM (micro),hiagm_micro_f1,0.8679,0.8582,0.97,0.35,HiAGM split; GloVe + bi-GRU
+A8_kl__fusion50,HiMatch (micro),hiagm_micro_f1,0.8679,0.862,0.59,0.35,HiAGM split
+A8_kl__fusion50,HGCLR (micro),hiagm_micro_f1,0.8679,0.8711,-0.32,0.35,HiAGM split; bert-base-uncased
+A8_kl__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.8099,0.8028,0.71,0.4,Macro-F1
+A8_kl__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.8099,0.8053,0.46,0.4,Macro-F1
+A8_kl__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.8099,0.812,-0.21,0.4,Macro-F1
+A8_kl__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8183,0.804,1.43,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8183,0.812,0.63,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion75,HiAGM (micro),hiagm_micro_f1,0.8674,0.8582,0.92,0.35,HiAGM split; GloVe + bi-GRU
+A8_kl__fusion75,HiMatch (micro),hiagm_micro_f1,0.8674,0.862,0.54,0.35,HiAGM split
+A8_kl__fusion75,HGCLR (micro),hiagm_micro_f1,0.8674,0.8711,-0.37,0.35,HiAGM split; bert-base-uncased
+A8_kl__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.8098,0.8028,0.7,0.4,Macro-F1
+A8_kl__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.8098,0.8053,0.45,0.4,Macro-F1
+A8_kl__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.8098,0.812,-0.22,0.4,Macro-F1
+A8_kl__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8186,0.804,1.46,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8186,0.812,0.66,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8679,0.8582,0.97,0.35,HiAGM split; GloVe + bi-GRU
+A8_kl__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8679,0.862,0.59,0.35,HiAGM split
+A8_kl__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8679,0.8711,-0.32,0.35,HiAGM split; bert-base-uncased
+A8_kl__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8099,0.8028,0.71,0.4,Macro-F1
+A8_kl__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8099,0.8053,0.46,0.4,Macro-F1
+A8_kl__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8099,0.812,-0.21,0.4,Macro-F1
+A8_kl__ts_sel,HDLTex (2017),hdltex_acc,0.7847,0.7658,1.89,0.42,"L1 x L2 under oracle routing; own splits, no validation set"
+A8_kl__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8035,0.804,-0.05,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+A8_kl__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8035,0.812,-0.85,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+A8_kl__ts_sel,HiAGM (micro),hiagm_micro_f1,0.8557,0.8582,-0.25,0.36,HiAGM split; GloVe + bi-GRU
+A8_kl__ts_sel,HiMatch (micro),hiagm_micro_f1,0.8557,0.862,-0.63,0.36,HiAGM split
+A8_kl__ts_sel,HGCLR (micro),hiagm_micro_f1,0.8557,0.8711,-1.54,0.36,HiAGM split; bert-base-uncased
+A8_kl__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7941,0.8028,-0.87,0.42,Macro-F1
+A8_kl__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7941,0.8053,-1.12,0.42,Macro-F1
+A8_kl__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7941,0.812,-1.79,0.42,Macro-F1
+L512_kl__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8443,0.804,4.03,0.37,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8443,0.812,3.23,0.37,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__all_sel,HiAGM (micro),hiagm_micro_f1,0.8869,0.8582,2.87,0.33,HiAGM split; GloVe + bi-GRU
+L512_kl__all_sel,HiMatch (micro),hiagm_micro_f1,0.8869,0.862,2.49,0.33,HiAGM split
+L512_kl__all_sel,HGCLR (micro),hiagm_micro_f1,0.8869,0.8711,1.58,0.33,HiAGM split; bert-base-uncased
+L512_kl__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8362,0.8028,3.34,0.38,Macro-F1
+L512_kl__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8362,0.8053,3.09,0.38,Macro-F1
+L512_kl__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8362,0.812,2.42,0.38,Macro-F1
+L512_kl__beam1,HDLTex (2017),hdltex_acc,0.8122,0.7658,4.64,0.4,"L1 x L2 under oracle routing; own splits, no validation set"
+L512_kl__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.8283,0.804,2.43,0.39,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.8283,0.812,1.63,0.39,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__beam1,HiAGM (micro),hiagm_micro_f1,0.8736,0.8582,1.54,0.34,HiAGM split; GloVe + bi-GRU
+L512_kl__beam1,HiMatch (micro),hiagm_micro_f1,0.8736,0.862,1.16,0.34,HiAGM split
+L512_kl__beam1,HGCLR (micro),hiagm_micro_f1,0.8736,0.8711,0.25,0.34,HiAGM split; bert-base-uncased
+L512_kl__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.8196,0.8028,1.68,0.4,Macro-F1
+L512_kl__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.8196,0.8053,1.43,0.4,Macro-F1
+L512_kl__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.8196,0.812,0.76,0.4,Macro-F1
+L512_kl__beam2,HDLTex (2017),hdltex_acc,0.8127,0.7658,4.69,0.4,"L1 x L2 under oracle routing; own splits, no validation set"
+L512_kl__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.829,0.804,2.5,0.39,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.829,0.812,1.7,0.39,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__beam2,HiAGM (micro),hiagm_micro_f1,0.8743,0.8582,1.61,0.34,HiAGM split; GloVe + bi-GRU
+L512_kl__beam2,HiMatch (micro),hiagm_micro_f1,0.8743,0.862,1.23,0.34,HiAGM split
+L512_kl__beam2,HGCLR (micro),hiagm_micro_f1,0.8743,0.8711,0.32,0.34,HiAGM split; bert-base-uncased
+L512_kl__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.8202,0.8028,1.74,0.4,Macro-F1
+L512_kl__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.8202,0.8053,1.49,0.4,Macro-F1
+L512_kl__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.8202,0.812,0.82,0.4,Macro-F1
+L512_kl__beam3,HDLTex (2017),hdltex_acc,0.8126,0.7658,4.68,0.4,"L1 x L2 under oracle routing; own splits, no validation set"
+L512_kl__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.829,0.804,2.5,0.39,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.829,0.812,1.7,0.39,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__beam3,HiAGM (micro),hiagm_micro_f1,0.8742,0.8582,1.6,0.34,HiAGM split; GloVe + bi-GRU
+L512_kl__beam3,HiMatch (micro),hiagm_micro_f1,0.8742,0.862,1.22,0.34,HiAGM split
+L512_kl__beam3,HGCLR (micro),hiagm_micro_f1,0.8742,0.8711,0.31,0.34,HiAGM split; bert-base-uncased
+L512_kl__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.8202,0.8028,1.74,0.4,Macro-F1
+L512_kl__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.8202,0.8053,1.49,0.4,Macro-F1
+L512_kl__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.8202,0.812,0.82,0.4,Macro-F1
+L512_kl__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8413,0.804,3.73,0.38,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8413,0.812,2.93,0.38,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__flat,HiAGM (micro),hiagm_micro_f1,0.884,0.8582,2.58,0.33,HiAGM split; GloVe + bi-GRU
+L512_kl__flat,HiMatch (micro),hiagm_micro_f1,0.884,0.862,2.2,0.33,HiAGM split
+L512_kl__flat,HGCLR (micro),hiagm_micro_f1,0.884,0.8711,1.29,0.33,HiAGM split; bert-base-uncased
+L512_kl__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.8333,0.8028,3.05,0.38,Macro-F1
+L512_kl__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.8333,0.8053,2.8,0.38,Macro-F1
+L512_kl__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.8333,0.812,2.13,0.38,Macro-F1
+L512_kl__full,HDLTex (2017),hdltex_acc,0.8126,0.7658,4.68,0.4,"L1 x L2 under oracle routing; own splits, no validation set"
+L512_kl__full,"Mutual Learning paper, hierarchical",leaf_acc,0.829,0.804,2.5,0.39,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__full,"Mutual Learning paper, flat leaf",leaf_acc,0.829,0.812,1.7,0.39,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__full,HiAGM (micro),hiagm_micro_f1,0.8742,0.8582,1.6,0.34,HiAGM split; GloVe + bi-GRU
+L512_kl__full,HiMatch (micro),hiagm_micro_f1,0.8742,0.862,1.22,0.34,HiAGM split
+L512_kl__full,HGCLR (micro),hiagm_micro_f1,0.8742,0.8711,0.31,0.34,HiAGM split; bert-base-uncased
+L512_kl__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.8202,0.8028,1.74,0.4,Macro-F1
+L512_kl__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.8202,0.8053,1.49,0.4,Macro-F1
+L512_kl__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.8202,0.812,0.82,0.4,Macro-F1
+L512_kl__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8388,0.804,3.48,0.38,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8388,0.812,2.68,0.38,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__fusion25,HiAGM (micro),hiagm_micro_f1,0.8823,0.8582,2.41,0.33,HiAGM split; GloVe + bi-GRU
+L512_kl__fusion25,HiMatch (micro),hiagm_micro_f1,0.8823,0.862,2.03,0.33,HiAGM split
+L512_kl__fusion25,HGCLR (micro),hiagm_micro_f1,0.8823,0.8711,1.12,0.33,HiAGM split; bert-base-uncased
+L512_kl__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.8295,0.8028,2.67,0.39,Macro-F1
+L512_kl__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.8295,0.8053,2.42,0.39,Macro-F1
+L512_kl__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.8295,0.812,1.75,0.39,Macro-F1
+L512_kl__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8451,0.804,4.11,0.37,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8451,0.812,3.31,0.37,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__fusion50,HiAGM (micro),hiagm_micro_f1,0.8877,0.8582,2.95,0.33,HiAGM split; GloVe + bi-GRU
+L512_kl__fusion50,HiMatch (micro),hiagm_micro_f1,0.8877,0.862,2.57,0.33,HiAGM split
+L512_kl__fusion50,HGCLR (micro),hiagm_micro_f1,0.8877,0.8711,1.66,0.33,HiAGM split; bert-base-uncased
+L512_kl__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.8365,0.8028,3.37,0.38,Macro-F1
+L512_kl__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.8365,0.8053,3.12,0.38,Macro-F1
+L512_kl__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.8365,0.812,2.45,0.38,Macro-F1
+L512_kl__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8443,0.804,4.03,0.37,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8443,0.812,3.23,0.37,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__fusion75,HiAGM (micro),hiagm_micro_f1,0.8869,0.8582,2.87,0.33,HiAGM split; GloVe + bi-GRU
+L512_kl__fusion75,HiMatch (micro),hiagm_micro_f1,0.8869,0.862,2.49,0.33,HiAGM split
+L512_kl__fusion75,HGCLR (micro),hiagm_micro_f1,0.8869,0.8711,1.58,0.33,HiAGM split; bert-base-uncased
+L512_kl__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.8362,0.8028,3.34,0.38,Macro-F1
+L512_kl__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.8362,0.8053,3.09,0.38,Macro-F1
+L512_kl__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.8362,0.812,2.42,0.38,Macro-F1
+L512_kl__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8443,0.804,4.03,0.37,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8443,0.812,3.23,0.37,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8869,0.8582,2.87,0.33,HiAGM split; GloVe + bi-GRU
+L512_kl__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8869,0.862,2.49,0.33,HiAGM split
+L512_kl__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8869,0.8711,1.58,0.33,HiAGM split; bert-base-uncased
+L512_kl__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8362,0.8028,3.34,0.38,Macro-F1
+L512_kl__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8362,0.8053,3.09,0.38,Macro-F1
+L512_kl__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8362,0.812,2.42,0.38,Macro-F1
+L512_kl__ts_sel,HDLTex (2017),hdltex_acc,0.8127,0.7658,4.69,0.4,"L1 x L2 under oracle routing; own splits, no validation set"
+L512_kl__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.829,0.804,2.5,0.39,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+L512_kl__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.829,0.812,1.7,0.39,"SciBERT-BioBERT mutual learning, flat fine-grained"
+L512_kl__ts_sel,HiAGM (micro),hiagm_micro_f1,0.8743,0.8582,1.61,0.34,HiAGM split; GloVe + bi-GRU
+L512_kl__ts_sel,HiMatch (micro),hiagm_micro_f1,0.8743,0.862,1.23,0.34,HiAGM split
+L512_kl__ts_sel,HGCLR (micro),hiagm_micro_f1,0.8743,0.8711,0.32,0.34,HiAGM split; bert-base-uncased
+L512_kl__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8202,0.8028,1.74,0.4,Macro-F1
+L512_kl__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8202,0.8053,1.49,0.4,Macro-F1
+L512_kl__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8202,0.812,0.82,0.4,Macro-F1
+main__all_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8163,0.804,1.23,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__all_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8163,0.812,0.43,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__all_sel,HiAGM (micro),hiagm_micro_f1,0.8658,0.8582,0.76,0.35,HiAGM split; GloVe + bi-GRU
+main__all_sel,HiMatch (micro),hiagm_micro_f1,0.8658,0.862,0.38,0.35,HiAGM split
+main__all_sel,HGCLR (micro),hiagm_micro_f1,0.8658,0.8711,-0.53,0.35,HiAGM split; bert-base-uncased
+main__all_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8073,0.8028,0.45,0.41,Macro-F1
+main__all_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8073,0.8053,0.2,0.41,Macro-F1
+main__all_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8073,0.812,-0.47,0.41,Macro-F1
+main__beam1,HDLTex (2017),hdltex_acc,0.7795,0.7658,1.37,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+main__beam1,"Mutual Learning paper, hierarchical",leaf_acc,0.7988,0.804,-0.52,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__beam1,"Mutual Learning paper, flat leaf",leaf_acc,0.7988,0.812,-1.32,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__beam1,HiAGM (micro),hiagm_micro_f1,0.8513,0.8582,-0.69,0.37,HiAGM split; GloVe + bi-GRU
+main__beam1,HiMatch (micro),hiagm_micro_f1,0.8513,0.862,-1.07,0.37,HiAGM split
+main__beam1,HGCLR (micro),hiagm_micro_f1,0.8513,0.8711,-1.98,0.37,HiAGM split; bert-base-uncased
+main__beam1,HiAGM (macro),hiagm_macro_f1_all_labels,0.7889,0.8028,-1.39,0.42,Macro-F1
+main__beam1,HiMatch (macro),hiagm_macro_f1_all_labels,0.7889,0.8053,-1.64,0.42,Macro-F1
+main__beam1,HGCLR (macro),hiagm_macro_f1_all_labels,0.7889,0.812,-2.31,0.42,Macro-F1
+main__beam2,HDLTex (2017),hdltex_acc,0.7802,0.7658,1.44,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+main__beam2,"Mutual Learning paper, hierarchical",leaf_acc,0.8002,0.804,-0.38,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__beam2,"Mutual Learning paper, flat leaf",leaf_acc,0.8002,0.812,-1.18,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__beam2,HiAGM (micro),hiagm_micro_f1,0.8525,0.8582,-0.57,0.37,HiAGM split; GloVe + bi-GRU
+main__beam2,HiMatch (micro),hiagm_micro_f1,0.8525,0.862,-0.95,0.37,HiAGM split
+main__beam2,HGCLR (micro),hiagm_micro_f1,0.8525,0.8711,-1.86,0.37,HiAGM split; bert-base-uncased
+main__beam2,HiAGM (macro),hiagm_macro_f1_all_labels,0.7903,0.8028,-1.25,0.42,Macro-F1
+main__beam2,HiMatch (macro),hiagm_macro_f1_all_labels,0.7903,0.8053,-1.5,0.42,Macro-F1
+main__beam2,HGCLR (macro),hiagm_macro_f1_all_labels,0.7903,0.812,-2.17,0.42,Macro-F1
+main__beam3,HDLTex (2017),hdltex_acc,0.7802,0.7658,1.44,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+main__beam3,"Mutual Learning paper, hierarchical",leaf_acc,0.8002,0.804,-0.38,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__beam3,"Mutual Learning paper, flat leaf",leaf_acc,0.8002,0.812,-1.18,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__beam3,HiAGM (micro),hiagm_micro_f1,0.8525,0.8582,-0.57,0.37,HiAGM split; GloVe + bi-GRU
+main__beam3,HiMatch (micro),hiagm_micro_f1,0.8525,0.862,-0.95,0.37,HiAGM split
+main__beam3,HGCLR (micro),hiagm_micro_f1,0.8525,0.8711,-1.86,0.37,HiAGM split; bert-base-uncased
+main__beam3,HiAGM (macro),hiagm_macro_f1_all_labels,0.7903,0.8028,-1.25,0.42,Macro-F1
+main__beam3,HiMatch (macro),hiagm_macro_f1_all_labels,0.7903,0.8053,-1.5,0.42,Macro-F1
+main__beam3,HGCLR (macro),hiagm_macro_f1_all_labels,0.7903,0.812,-2.17,0.42,Macro-F1
+main__flat,"Mutual Learning paper, hierarchical",leaf_acc,0.8119,0.804,0.79,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__flat,"Mutual Learning paper, flat leaf",leaf_acc,0.8119,0.812,-0.01,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__flat,HiAGM (micro),hiagm_micro_f1,0.8617,0.8582,0.35,0.36,HiAGM split; GloVe + bi-GRU
+main__flat,HiMatch (micro),hiagm_micro_f1,0.8617,0.862,-0.03,0.36,HiAGM split
+main__flat,HGCLR (micro),hiagm_micro_f1,0.8617,0.8711,-0.94,0.36,HiAGM split; bert-base-uncased
+main__flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.803,0.8028,0.02,0.41,Macro-F1
+main__flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.803,0.8053,-0.23,0.41,Macro-F1
+main__flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.803,0.812,-0.9,0.41,Macro-F1
+main__full,HDLTex (2017),hdltex_acc,0.7802,0.7658,1.44,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+main__full,"Mutual Learning paper, hierarchical",leaf_acc,0.8002,0.804,-0.38,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__full,"Mutual Learning paper, flat leaf",leaf_acc,0.8002,0.812,-1.18,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__full,HiAGM (micro),hiagm_micro_f1,0.8525,0.8582,-0.57,0.37,HiAGM split; GloVe + bi-GRU
+main__full,HiMatch (micro),hiagm_micro_f1,0.8525,0.862,-0.95,0.37,HiAGM split
+main__full,HGCLR (micro),hiagm_micro_f1,0.8525,0.8711,-1.86,0.37,HiAGM split; bert-base-uncased
+main__full,HiAGM (macro),hiagm_macro_f1_all_labels,0.7903,0.8028,-1.25,0.42,Macro-F1
+main__full,HiMatch (macro),hiagm_macro_f1_all_labels,0.7903,0.8053,-1.5,0.42,Macro-F1
+main__full,HGCLR (macro),hiagm_macro_f1_all_labels,0.7903,0.812,-2.17,0.42,Macro-F1
+main__fusion25,"Mutual Learning paper, hierarchical",leaf_acc,0.8105,0.804,0.65,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__fusion25,"Mutual Learning paper, flat leaf",leaf_acc,0.8105,0.812,-0.15,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__fusion25,HiAGM (micro),hiagm_micro_f1,0.8614,0.8582,0.32,0.36,HiAGM split; GloVe + bi-GRU
+main__fusion25,HiMatch (micro),hiagm_micro_f1,0.8614,0.862,-0.06,0.36,HiAGM split
+main__fusion25,HGCLR (micro),hiagm_micro_f1,0.8614,0.8711,-0.97,0.36,HiAGM split; bert-base-uncased
+main__fusion25,HiAGM (macro),hiagm_macro_f1_all_labels,0.8009,0.8028,-0.19,0.41,Macro-F1
+main__fusion25,HiMatch (macro),hiagm_macro_f1_all_labels,0.8009,0.8053,-0.44,0.41,Macro-F1
+main__fusion25,HGCLR (macro),hiagm_macro_f1_all_labels,0.8009,0.812,-1.11,0.41,Macro-F1
+main__fusion50,"Mutual Learning paper, hierarchical",leaf_acc,0.8157,0.804,1.17,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__fusion50,"Mutual Learning paper, flat leaf",leaf_acc,0.8157,0.812,0.37,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__fusion50,HiAGM (micro),hiagm_micro_f1,0.8655,0.8582,0.73,0.35,HiAGM split; GloVe + bi-GRU
+main__fusion50,HiMatch (micro),hiagm_micro_f1,0.8655,0.862,0.35,0.35,HiAGM split
+main__fusion50,HGCLR (micro),hiagm_micro_f1,0.8655,0.8711,-0.56,0.35,HiAGM split; bert-base-uncased
+main__fusion50,HiAGM (macro),hiagm_macro_f1_all_labels,0.8064,0.8028,0.36,0.41,Macro-F1
+main__fusion50,HiMatch (macro),hiagm_macro_f1_all_labels,0.8064,0.8053,0.11,0.41,Macro-F1
+main__fusion50,HGCLR (macro),hiagm_macro_f1_all_labels,0.8064,0.812,-0.56,0.41,Macro-F1
+main__fusion75,"Mutual Learning paper, hierarchical",leaf_acc,0.8163,0.804,1.23,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__fusion75,"Mutual Learning paper, flat leaf",leaf_acc,0.8163,0.812,0.43,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__fusion75,HiAGM (micro),hiagm_micro_f1,0.8658,0.8582,0.76,0.35,HiAGM split; GloVe + bi-GRU
+main__fusion75,HiMatch (micro),hiagm_micro_f1,0.8658,0.862,0.38,0.35,HiAGM split
+main__fusion75,HGCLR (micro),hiagm_micro_f1,0.8658,0.8711,-0.53,0.35,HiAGM split; bert-base-uncased
+main__fusion75,HiAGM (macro),hiagm_macro_f1_all_labels,0.8076,0.8028,0.48,0.41,Macro-F1
+main__fusion75,HiMatch (macro),hiagm_macro_f1_all_labels,0.8076,0.8053,0.23,0.41,Macro-F1
+main__fusion75,HGCLR (macro),hiagm_macro_f1_all_labels,0.8076,0.812,-0.44,0.41,Macro-F1
+main__fusion_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8163,0.804,1.23,0.4,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__fusion_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8163,0.812,0.43,0.4,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__fusion_sel,HiAGM (micro),hiagm_micro_f1,0.8658,0.8582,0.76,0.35,HiAGM split; GloVe + bi-GRU
+main__fusion_sel,HiMatch (micro),hiagm_micro_f1,0.8658,0.862,0.38,0.35,HiAGM split
+main__fusion_sel,HGCLR (micro),hiagm_micro_f1,0.8658,0.8711,-0.53,0.35,HiAGM split; bert-base-uncased
+main__fusion_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.8073,0.8028,0.45,0.41,Macro-F1
+main__fusion_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.8073,0.8053,0.2,0.41,Macro-F1
+main__fusion_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.8073,0.812,-0.47,0.41,Macro-F1
+main__ts_sel,HDLTex (2017),hdltex_acc,0.7802,0.7658,1.44,0.43,"L1 x L2 under oracle routing; own splits, no validation set"
+main__ts_sel,"Mutual Learning paper, hierarchical",leaf_acc,0.8002,0.804,-0.38,0.41,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+main__ts_sel,"Mutual Learning paper, flat leaf",leaf_acc,0.8002,0.812,-1.18,0.41,"SciBERT-BioBERT mutual learning, flat fine-grained"
+main__ts_sel,HiAGM (micro),hiagm_micro_f1,0.8525,0.8582,-0.57,0.37,HiAGM split; GloVe + bi-GRU
+main__ts_sel,HiMatch (micro),hiagm_micro_f1,0.8525,0.862,-0.95,0.37,HiAGM split
+main__ts_sel,HGCLR (micro),hiagm_micro_f1,0.8525,0.8711,-1.86,0.37,HiAGM split; bert-base-uncased
+main__ts_sel,HiAGM (macro),hiagm_macro_f1_all_labels,0.7903,0.8028,-1.25,0.42,Macro-F1
+main__ts_sel,HiMatch (macro),hiagm_macro_f1_all_labels,0.7903,0.8053,-1.5,0.42,Macro-F1
+main__ts_sel,HGCLR (macro),hiagm_macro_f1_all_labels,0.7903,0.812,-2.17,0.42,Macro-F1
+tfidf_flat,"Mutual Learning paper, hierarchical",leaf_acc,0.7946,0.804,-0.94,0.42,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+tfidf_flat,"Mutual Learning paper, flat leaf",leaf_acc,0.7946,0.812,-1.74,0.42,"SciBERT-BioBERT mutual learning, flat fine-grained"
+tfidf_flat,HiAGM (micro),hiagm_micro_f1,0.8469,0.8582,-1.13,0.37,HiAGM split; GloVe + bi-GRU
+tfidf_flat,HiMatch (micro),hiagm_micro_f1,0.8469,0.862,-1.51,0.37,HiAGM split
+tfidf_flat,HGCLR (micro),hiagm_micro_f1,0.8469,0.8711,-2.42,0.37,HiAGM split; bert-base-uncased
+tfidf_flat,HiAGM (macro),hiagm_macro_f1_all_labels,0.7839,0.8028,-1.89,0.42,Macro-F1
+tfidf_flat,HiMatch (macro),hiagm_macro_f1_all_labels,0.7839,0.8053,-2.14,0.42,Macro-F1
+tfidf_flat,HGCLR (macro),hiagm_macro_f1_all_labels,0.7839,0.812,-2.81,0.42,Macro-F1
+tfidf_two_stage,HDLTex (2017),hdltex_acc,0.7428,0.7658,-2.3,0.45,"L1 x L2 under oracle routing; own splits, no validation set"
+tfidf_two_stage,"Mutual Learning paper, hierarchical",leaf_acc,0.7535,0.804,-5.05,0.44,strict joint accuracy; 256 tokens; 80% train; validation drawn from test
+tfidf_two_stage,"Mutual Learning paper, flat leaf",leaf_acc,0.7535,0.812,-5.85,0.44,"SciBERT-BioBERT mutual learning, flat fine-grained"
+tfidf_two_stage,HiAGM (micro),hiagm_micro_f1,0.8115,0.8582,-4.67,0.4,HiAGM split; GloVe + bi-GRU
+tfidf_two_stage,HiMatch (micro),hiagm_micro_f1,0.8115,0.862,-5.05,0.4,HiAGM split
+tfidf_two_stage,HGCLR (micro),hiagm_micro_f1,0.8115,0.8711,-5.96,0.4,HiAGM split; bert-base-uncased
+tfidf_two_stage,HiAGM (macro),hiagm_macro_f1_all_labels,0.7458,0.8028,-5.7,0.45,Macro-F1
+tfidf_two_stage,HiMatch (macro),hiagm_macro_f1_all_labels,0.7458,0.8053,-5.95,0.45,Macro-F1
+tfidf_two_stage,HGCLR (macro),hiagm_macro_f1_all_labels,0.7458,0.812,-6.62,0.45,Macro-F1

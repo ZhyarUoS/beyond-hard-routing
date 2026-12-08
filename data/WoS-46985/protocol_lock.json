@@ -1,0 +1,17 @@
+{
+  "labels_sha256": "91a46629b7ce213d161f0c112999a3beebff6788b3143906f669a76a92b7f64a",
+  "encoders": {
+    "sci": "allenai/scibert_scivocab_uncased",
+    "bio": "dmis-lab/biobert-base-cased-v1.2"
+  },
+  "variants": {
+    "main": "cab60fc90248de8b",
+    "A1_no_mutual": "71cfdb46f76a93cc",
+    "A2_sci_only": "c43665525de5fa51",
+    "A8_kl": "9095022fc9a1bb54",
+    "A10_focal_indep": "c876951aabb841cd",
+    "A7_focal": "283cf273ba482a2d",
+    "A11_kl_focal": "2ae271aa5ccc45e3",
+    "L512_kl": "1c95c222a1a7046b"
+  }
+}
